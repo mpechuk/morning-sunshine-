@@ -1,177 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Morning Sunshine — Monday, April 20, 2026</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Good news daily: uplifting tech and photography stories, plus Henderson and Las Vegas news. Saturday, December 12, 2026.">
+<title>Good news daily · Saturday, December 12, 2026</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;background:#fef9f0;color:#1a1a1a;line-height:1.6}
-.masthead{background:#1c1917;color:#fef9f0;text-align:center;border-bottom:4px solid #d97706}
-.masthead-top{padding:24px 20px 16px;border-bottom:1px solid rgba(255,255,255,.15)}
-.edition-label{font-size:.7rem;letter-spacing:3px;text-transform:uppercase;color:#d97706;margin-bottom:8px;font-family:system-ui,sans-serif}
-.newspaper-name{font-size:clamp(2.4rem,8vw,5rem);font-weight:900;letter-spacing:-2px;color:#fbbf24;text-shadow:0 2px 20px rgba(251,191,36,.3);font-style:italic;line-height:1}
-.motto{font-size:.95rem;font-style:italic;color:rgba(255,255,255,.65);margin-top:6px;letter-spacing:2px}
-.masthead-meta{display:flex;justify-content:space-between;align-items:center;padding:10px 28px;font-size:.78rem;color:rgba(255,255,255,.55);font-family:system-ui,sans-serif}
-.masthead-meta .date{font-weight:700;color:#fbbf24;font-size:.85rem}
-.ticker{background:#d97706;color:#fff;padding:8px 0;text-align:center;font-size:.8rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;font-family:system-ui,sans-serif}
-.container{max-width:1200px;margin:0 auto;padding:36px 16px}
-.featured{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 28px rgba(0,0,0,.1);margin-bottom:44px}
-@media(max-width:760px){.featured{grid-template-columns:1fr}}
-.featured-img{display:flex;align-items:center;justify-content:center;padding:60px 40px;min-height:340px}
-.featured-emoji{font-size:7.5rem;filter:drop-shadow(0 8px 28px rgba(0,0,0,.35))}
-.featured-body{padding:40px;display:flex;flex-direction:column;justify-content:center;border-left:4px solid #d97706}
-.badge{display:inline-block;font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:3px 12px;border-radius:20px;color:#fff;margin-bottom:14px;font-family:system-ui,sans-serif}
-.featured-body h2{font-size:clamp(1.45rem,3vw,2.4rem);line-height:1.2;margin-bottom:12px;font-weight:900}
-.featured-body .deck{font-size:1.05rem;color:#4b5563;font-style:italic;margin-bottom:18px;line-height:1.55}
-.featured-body .story-text p{font-size:.93rem;color:#374151;margin-bottom:10px;line-height:1.72}
-.section-divider{text-align:center;margin:0 0 32px;position:relative}
-.section-divider::before{content:'';position:absolute;top:50%;left:0;right:0;height:1px;background:#d1d5db}
-.section-divider span{position:relative;background:#fef9f0;padding:0 20px;font-size:.7rem;letter-spacing:4px;text-transform:uppercase;color:#9ca3af;font-family:system-ui,sans-serif}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:580px){.grid{grid-template-columns:1fr}}
-.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.07);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-4px);box-shadow:0 10px 32px rgba(0,0,0,.12)}
-.card-img{display:flex;align-items:center;justify-content:center;padding:28px 20px;min-height:150px}
-.card-emoji{font-size:3.8rem;filter:drop-shadow(0 4px 10px rgba(0,0,0,.28))}
-.card-content{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
-.card-headline{font-size:1rem;font-weight:800;line-height:1.3;margin-bottom:7px}
-.card-deck{font-size:.82rem;color:#4b5563;font-style:italic;margin-bottom:10px;line-height:1.5}
-.card-text{font-size:.8rem;color:#374151;line-height:1.65;flex:1}
-.card-text p{margin-bottom:7px}
-a.source{display:inline-flex;align-items:center;gap:5px;font-size:.72rem;color:#9ca3af;text-decoration:none;margin-top:12px;padding-top:12px;border-top:1px solid #f3f4f6;font-family:system-ui,sans-serif;transition:color .2s}
-a.source:hover{color:#d97706}
-a.source::before{content:'→'}
-footer{text-align:center;padding:40px 20px;color:#9ca3af;font-size:.78rem;font-family:system-ui,sans-serif;border-top:1px solid #e5e7eb;margin-top:20px}
-footer strong{color:#d97706}
-footer a{color:#d97706}
+:root{
+  color-scheme: light dark;
+  --bg:#ffffff; --ink:#111111; --muted:#5a5a5a; --rule:#111111; --hair:#dddddd; --block:#f1f1f1;
+  --red:#e30613;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#111111; --ink:#f2f2f2; --muted:#a8a8a8; --rule:#f2f2f2; --hair:#2c2c2c; --block:#1c1c1c}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+header{border-top:10px solid var(--rule);padding-top:18px;margin-bottom:28px}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:14px}
+h1{font-size:clamp(40px,9vw,88px);font-weight:900;letter-spacing:-0.035em;line-height:.9;margin:0}
+h1 span{color:var(--red)}
+.date{font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em}
+.opener{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin:16px 0 0;max-width:40em}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:36px 28px}
+article{border-top:2px solid var(--rule);padding-top:14px;display:flex;flex-direction:column}
+.visual{aspect-ratio:16/10;background:var(--block);display:flex;flex-direction:column;justify-content:space-between;padding:16px;margin-bottom:14px;position:relative;overflow:hidden}
+.visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;background:var(--block)}
+.visual .num{font-size:88px;font-weight:900;line-height:.8;letter-spacing:-0.05em;position:relative;z-index:1}
+.visual .kw{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);position:relative;z-index:1}
+.visual::after{content:"";position:absolute;right:0;top:0;width:28%;height:100%;background:var(--red);z-index:0}
+.photo .visual::after{width:100%;height:8px;top:auto;bottom:0;z-index:3}
+.local .visual::after{width:8px;height:100%;left:0;right:auto;z-index:3}
+.visual:has(img) .num,.visual:has(img) .kw{visibility:hidden}
+.label{display:inline-block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:6px}
+h2{font-size:23px;font-weight:800;letter-spacing:-0.015em;line-height:1.15;margin:0 0 10px}
+p.why{margin:0 0 14px;font-size:16px}
+.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px 18px}
+a.src{font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);align-self:flex-start;padding-bottom:1px}
+a.src:hover{color:var(--red)}
+.section-head{margin:64px 0 24px;border-top:10px solid var(--rule);padding-top:14px}
+.section-head h3{font-size:clamp(28px,5vw,44px);font-weight:900;letter-spacing:-0.03em;line-height:1;margin:0}
+.section-head p{font-size:14px;color:var(--muted);margin:8px 0 0}
+footer{margin-top:48px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
-<header class="masthead">
-  <div class="masthead-top">
-    <p class="edition-label">Est. 2026 · Good News Only · Vol. 1</p>
-    <h1 class="newspaper-name">The Morning Sunshine</h1>
-    <p class="motto">“All the news that’s fit to smile about”</p>
+<div class="wrap">
+<header>
+  <div class="masthead">
+    <h1>Good news<span>.</span></h1>
+    <div class="date">Saturday, December 12, 2026</div>
   </div>
-  <div class="masthead-meta">
-    <span>Daily Edition</span>
-    <span class="date">Monday, April 20, 2026</span>
-    <span>☀️ Sunny Skies Ahead</span>
-  </div>
+  <p class="opener">Good morning. A new observatory opens its eyes, cameras get sharper and cheaper, and the best meteor shower of the year arrives this weekend.</p>
+  <p class="note">Each story links to its original page. Photos belong to the outlets that published them.</p>
 </header>
-<div class="ticker">✨ Today’s Edition: 10 Stories Guaranteed to Brighten Your Day ✨</div>
-<main class="container">
-<article class="featured">
-  <div class="featured-img" style="background:linear-gradient(135deg,#14532d,#22c55e)"><span class="featured-emoji">🌍</span></div>
-  <div class="featured-body">
-    <span class="badge" style="background:#22c55e">Environment</span>
-    <h2>Scientists Confirm Ozone Layer Healing Ahead of Schedule</h2>
-    <p class="deck">Decades of global cooperation on banning CFCs are paying off faster than anyone predicted.</p>
-    <div class="story-text"><p>In a landmark update to the ongoing UN Environment Programme monitoring effort, researchers confirmed in early 2026 that the Antarctic ozone hole is shrinking at a pace that outstrips even optimistic projections made when the Montreal Protocol was signed in 1987. Scientists attribute the acceleration to stricter enforcement of CFC bans and an unexpected reduction in industrial byproduct emissions.</p><p>Dr. Susan Solomon, one of the pioneering researchers who first linked CFCs to ozone depletion, called the findings 'a genuine triumph of international science and diplomacy.' The ozone layer shields all life on Earth from harmful ultraviolet radiation, and its recovery is expected to prevent millions of cases of skin cancer annually by mid-century.</p><p>Environmentalists are already citing the ozone success as a blueprint for tackling climate change, pointing out that when humanity agrees on a problem and acts together, nature can and does bounce back.</p></div>
-    <a class="source" href="https://www.unep.org/news-and-stories/press-release/scientific-assessment-ozone-depletion-2022" target="_blank" rel="noopener">UN Environment Programme</a>
-  </div>
+
+<main class="grid">
+<article class="tech">
+  <div class="visual"><img src="https://nsf-gov-resources.nsf.gov/styles/_inline_image_full_width/s3/media_hub/noirlab2521i-cropped.jpg?itok=-TYWgdjZ" alt="The Vera C. Rubin Observatory on its mountaintop in Chile" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">01</span><span class="kw">Astronomy</span></div>
+  <span class="label">Tech</span>
+  <h2>Rubin Observatory is officially open</h2>
+  <p class="why">The NSF and the Department of Energy inaugurated the Vera C. Rubin Observatory in Chile, which began a 10-year survey that photographs the whole southern sky again and again. It already sends out millions of alerts a night about things that change in the sky, and early data is in scientists&#x27; hands.</p>
+  <div class="links"><a class="src" href="https://www.nsf.gov/news/doe-nsf-mark-inauguration-vera-c-rubin-observatory-chile">Read the original at NSF</a></div>
 </article>
-<div class="section-divider"><span>More Good News</span></div>
-<div class="grid">
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#052e16,#16a34a)"><span class="card-emoji">🐶</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#16a34a">Animals</span>
-    <h3 class="card-headline">Rescue Dog Becomes Certified Therapy Hero at Children's Hospital</h3>
-    <p class="card-deck">Biscuit, a once-abandoned beagle mix, now brings daily comfort to young patients in Seattle.</p>
-    <div class="card-text"><p>Two years ago, Biscuit was found shivering under a highway overpass in Tacoma, Washington. Today, the cheerful beagle mix trots the corridors of Seattle Children's Hospital three days a week, tail wagging, spreading joy to patients who are far from home and dealing with some of the hardest moments of their young lives. Hospital staff say Biscuit's visits measurably reduce anxiety scores among patients before procedures.</p><p>His handler, retired schoolteacher Margaret Okonkwo, adopted Biscuit after fostering him through the local humane society. 'He just had this gift,' she told reporters. 'Every child he meets, he looks at them like they're the most important person in the world.' The pair completed a rigorous Pet Partners therapy certification program together.</p><p>Seattle Children's Hospital reports that its animal-assisted therapy program, which now includes six certified dogs, has expanded following documented improvements in patient recovery times and overall well-being scores.</p></div>
-    <a class="source" href="https://www.seattlechildrens.org/get-involved/ways-to-give/events/" target="_blank" rel="noopener">Seattle Children's Hospital</a>
-  </div>
+<article class="tech">
+  <div class="visual"><img src="https://cdn.mos.cms.futurecdn.net/jSEzLYhCCfkLg33HS7ffHW-1031-80.jpg" alt="One of the first images from NASA&#x27;s Roman Space Telescope" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">02</span><span class="kw">Space</span></div>
+  <span class="label">Tech</span>
+  <h2>The Roman Space Telescope sends its first pictures</h2>
+  <p class="why">NASA released seven early images from its new telescope, whose 288MP camera sees an area at least 100 times wider than Hubble&#x27;s, including the Orion Nebula and the galaxy Fornax A. Over the next ten years it should image more than a billion galaxies.</p>
+  <div class="links"><a class="src" href="https://www.digitalcameraworld.com/photography/astrophotography/nasa-reveals-extraordinary-first-images-ever-photographed-with-the-new-nancy-grace-roman-space-telescope">Read the original at Digital Camera World</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#831843,#ec4899)"><span class="card-emoji">💧</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#ec4899">Kindness</span>
-    <h3 class="card-headline">Teen Inventor's Low-Cost Water Filter Reaches 50,000 Families</h3>
-    <p class="card-deck">A high school science project has turned into a full humanitarian operation delivering clean water worldwide.</p>
-    <div class="card-text"><p>What started as a ninth-grade science fair entry in Nairobi has blossomed into one of the most celebrated youth-led humanitarian initiatives of the decade. Amara Njoroge, now 19, designed a ceramic and activated-charcoal water filter that can be assembled from locally sourced materials for under three dollars. Her design won regional and national science competitions before catching the attention of a Swiss NGO.</p><p>With funding and logistical support, Amara's nonprofit, ClearFlow, has now distributed filters to over 50,000 families across Kenya, Uganda, and Ethiopia. Independent testing by university engineers confirms the filters remove over 99.9 percent of common waterborne pathogens, including E. coli and cholera bacteria.</p><p>'I just wanted to help my grandmother's village,' Amara said during a recent TED appearance that has since garnered more than four million views online. She is currently deferring her university scholarship to oversee ClearFlow's expansion into rural Bangladesh later this year.</p></div>
-    <a class="source" href="https://www.ted.com/talks" target="_blank" rel="noopener">TED</a>
-  </div>
+<article class="tech">
+  <div class="visual"><img src="https://scitechdaily.com/images/Infrared-Thermographic-Camera-Scanner.jpg" alt="An infrared thermal camera image" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">03</span><span class="kw">Sensors</span></div>
+  <span class="label">Tech</span>
+  <h2>A small design change could make infrared cameras much cheaper</h2>
+  <p class="why">University of Chicago researchers placed a sensor&#x27;s electrodes side by side instead of stacking them, and their quantum-dot sensors turned up to 70% of infrared light into signal. They also run far warmer than today&#x27;s best sensors and were still working more than a year later.</p>
+  <div class="links"><a class="src" href="https://scitechdaily.com/a-tiny-design-change-could-make-infrared-cameras-dramatically-cheaper/">Read the original at SciTechDaily</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#4c1d95,#8b5cf6)"><span class="card-emoji">🏃</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#8b5cf6">Sports</span>
-    <h3 class="card-headline">World's Oldest Marathon Runner Crosses Finish Line at Age 90</h3>
-    <p class="card-deck">Fauja Singh's spiritual successor inspires millions as nonagenarian completes a full 26.2-mile race.</p>
-    <div class="card-text"><p>Wearing neon-orange trainers and a smile broad enough to power a small city, 90-year-old Uruguayan grandfather Héctor Varela crossed the finish line of the Buenos Aires Marathon in April 2026 to a standing ovation that lasted nearly ten minutes. Varela, who only took up running at age 74 after his doctor warned him about high blood pressure, completed the course in just over eight hours.</p><p>His family — including four children, eleven grandchildren, and two great-grandchildren — ran the final 200 meters alongside him. Video of the finish flooded social media within hours, accumulating more than 30 million views by the following morning and spawning the hashtag #NeverTooLate in 40 countries.</p><p>Race medical director Dr. Paula Ríos said Varela underwent full cardiac screening and is 'in remarkable health.' He told reporters his secret is simple: 'Eat vegetables, sleep well, argue less, and never, ever sit still for too long.'</p></div>
-    <a class="source" href="https://www.worldathletics.org/news" target="_blank" rel="noopener">World Athletics</a>
-  </div>
+<article class="tech">
+  <div class="visual"><img src="https://scitechdaily.com/images/Butterfly-Mimic-Airborne-Sampling-Technology.jpg" alt="Illustration of the butterfly-inspired air sampler" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">04</span><span class="kw">Health tech</span></div>
+  <span class="label">Tech</span>
+  <h2>A 12-cent device that catches viruses in the air</h2>
+  <p class="why">Inspired by the way butterflies drink, a coin-sized sampler needs no pump or battery and was about 100 times more sensitive to a COVID protein than standard air samplers. At about 12 cents each, it could bring screening to places with little equipment.</p>
+  <div class="links"><a class="src" href="https://scitechdaily.com/this-12-cent-butterfly-inspired-device-detects-viral-proteins-with-stunning-sensitivity/">Read the original at SciTechDaily</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#312e81,#6366f1)"><span class="card-emoji">🤖</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#6366f1">Tech</span>
-    <h3 class="card-headline">AI Tool Deciphers Ancient Language Lost for 3,000 Years</h3>
-    <p class="card-deck">A breakthrough machine-learning model has finally unlocked the mystery of the Proto-Elamite script.</p>
-    <div class="card-text"><p>For more than a century, the Proto-Elamite script — etched onto clay tablets in what is now modern Iran between 3200 and 2900 BCE — stubbornly resisted every attempt at translation. Scholars knew it was a writing system, but without a bilingual key like the Rosetta Stone, its meaning remained sealed away. That changed in early 2026, when a collaborative team from Oxford University and Google DeepMind applied a new large-language AI model trained on known ancient scripts.</p><p>The model identified recurring structural patterns and cross-referenced them with contemporaneous Sumerian administrative records, cracking enough of the code to translate approximately 60 percent of the known tablet collection. The tablets, it turns out, are largely detailed grain and livestock inventories — humble in subject matter but monumental in historical significance.</p><p>'We can now hear the voices of Bronze Age accountants,' said lead researcher Dr. Ella Perkins, laughing. 'It is perhaps the least glamorous and most thrilling discovery I've ever been part of.'</p></div>
-    <a class="source" href="https://deepmind.google/discover/blog/" target="_blank" rel="noopener">Google DeepMind Blog</a>
-  </div>
+<article class="tech">
+  <div class="visual"><img src="https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Android-ASL-to-text-1.jpg?resize=1200%2C630&amp;ssl=1" alt="An Android phone turning sign language into text" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">05</span><span class="kw">Accessibility</span></div>
+  <span class="label">Tech</span>
+  <h2>More Android phones can turn sign language into text</h2>
+  <p class="why">Google&#x27;s camera-based feature that reads American Sign Language and types it as English is coming to Samsung and Motorola phones, not just Pixels. It was built over four years with the National Technical Institute for the Deaf and works in any app that uses Gboard.</p>
+  <div class="links"><a class="src" href="https://www.digitaltrends.com/phones/google-sign-language-translation-samsung-motorola/">Read the original at Digital Trends</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#164e63,#06b6d4)"><span class="card-emoji">🌲</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#06b6d4">Community</span>
-    <h3 class="card-headline">Town of 800 Plants One Million Trees in a Single Weekend</h3>
-    <p class="card-deck">Volunteers from a tiny Canadian community shattered records and reforested a wildfire-scarred valley.</p>
-    <div class="card-text"><p>The small town of Clearwater, British Columbia, has long been defined by the forests that surround it — and by the devastating wildfires that have scorched those forests in recent years. But on the weekend of April 11–12, 2026, more than 6,000 volunteers descended on the region, many travelling from as far away as Vancouver and Calgary, to plant one million native tree seedlings across 4,000 acres of fire-damaged land.</p><p>Organized by local nonprofit Roots of Resilience, the event broke the Canadian single-weekend community planting record. Species planted included Douglas fir, western red cedar, and trembling aspen — all chosen for their resilience to future drought conditions. Local schoolchildren painted personalized tags for thousands of the seedlings.</p><p>'We cried all weekend,' admitted Roots of Resilience founder Lena Thunderbird. 'Happy tears. Every single one.' Federal environment officials have pledged matching grants to water and maintain the new forest through its critical first three growing seasons.</p></div>
-    <a class="source" href="https://www.canada.ca/en/environment-climate-change/news.html" target="_blank" rel="noopener">Environment and Climate Change Canada</a>
-  </div>
+<article class="photo">
+  <div class="visual"><img src="https://cdn.mos.cms.futurecdn.net/MkSbnekBP2eaC7bBZNGh9Q-2560-80.jpg" alt="The Sigma fp2 camera" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">06</span><span class="kw">Cameras</span></div>
+  <span class="label">Photography</span>
+  <h2>The world&#x27;s smallest full-frame camera just got better</h2>
+  <p class="why">One month after launch, Sigma&#x27;s fp2 has new firmware that makes its tracking autofocus more responsive and fixes a few recording bugs. It&#x27;s a free upgrade that makes a tiny camera more pleasant to use.</p>
+  <div class="links"><a class="src" href="https://www.digitalcameraworld.com/tech/firmware/worlds-smallest-full-frame-mirrorless-camera-just-got-better-one-month-after-launch">Read the original at Digital Camera World</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#7f1d1d,#ef4444)"><span class="card-emoji">🏥</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#ef4444">Health</span>
-    <h3 class="card-headline">Breakthrough Drug Sends Aggressive Childhood Cancer Into Remission</h3>
-    <p class="card-deck">A new CAR-T cell therapy has achieved 94 percent remission rates in pediatric acute lymphoblastic leukemia trials.</p>
-    <div class="card-text"><p>Results published in the New England Journal of Medicine in early 2026 have sent waves of hope through pediatric oncology wards worldwide. A refined CAR-T cell therapy developed jointly by researchers at Great Ormond Street Hospital in London and St. Jude Children's Research Hospital in Memphis achieved a 94 percent complete remission rate in children with relapsed or refractory acute lymphoblastic leukemia — a cancer that previously carried a grim prognosis after relapse.</p><p>Of the 112 children enrolled in the phase-three trial, 86 remained cancer-free at the 18-month follow-up mark. Side effects were significantly reduced compared to earlier CAR-T therapies, thanks to a novel 'dimmer switch' mechanism that allows doctors to modulate the immune response with precision.</p><p>Dr. Ajay Bhatt of St. Jude called the results 'the most exciting data I have seen in 30 years of pediatric oncology.' Regulatory fast-track approval is expected in the US and UK before the end of 2026, with compassionate-use access already available in both countries.</p></div>
-    <a class="source" href="https://www.nejm.org/" target="_blank" rel="noopener">New England Journal of Medicine</a>
-  </div>
+<article class="photo">
+  <div class="visual"><img src="https://cdn.mos.cms.futurecdn.net/2BMvNzVZnyVYfatDQHimmY-2560-80.jpg" alt="The Andromeda galaxy, glowing against a dark sky" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">07</span><span class="kw">Astrophotography</span></div>
+  <span class="label">Photography</span>
+  <h2>248 hours of patience for one Andromeda photo</h2>
+  <p class="why">Kay Ogetay stacked nearly two years of exposures to make a glowing Andromeda that became NASA&#x27;s picture of the day. The same roundup has a billion-pixel Carina Nebula mosaic and an iPhone shot of Earth from the space station.</p>
+  <div class="links"><a class="src" href="https://www.digitalcameraworld.com/photography/astrophotography/a-glowing-andromeda-to-a-billion-pixel-frame-these-are-the-three-best-astrophotos-ive-seen-this-week">Read the original at Digital Camera World</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#7c2d12,#f97316)"><span class="card-emoji">🎨</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#f97316">Arts</span>
-    <h3 class="card-headline">Legally Blind Painter's Work Sells Out Debut Gallery Show in Hours</h3>
-    <p class="card-deck">Artist Tomás Reyes uses touch, sound, and limited peripheral vision to create vivid, luminous canvases.</p>
-    <div class="card-text"><p>When Tomás Reyes lost most of his central vision to Stargardt disease at age 23, he thought his lifelong dream of being a painter was over. Instead, he developed an entirely new technique: building textured canvases he navigates by feel, playing music that corresponds to the colours he wants to evoke, and using his remaining peripheral vision to step back and assess large-scale composition.</p><p>The result — 24 large-format oil paintings shown at Madrid's Sala Alcalá gallery on April 15, 2026 — sold out within four hours of the doors opening, with prices ranging from €3,000 to €28,000. Photographs of the luminous, colour-saturated works spread virally online, drawing comparisons to Rothko and Bonnard.</p><p>'I stopped trying to paint what I used to see,' Reyes told the crowd at his opening-night talk, pausing to laugh, 'and started painting what everything feels like. Turns out, that's much more interesting anyway.' A waiting list for his next collection already has over 200 names.</p></div>
-    <a class="source" href="https://www.theguardian.com/artanddesign" target="_blank" rel="noopener">The Guardian</a>
-  </div>
+<article class="photo">
+  <div class="visual"><img src="https://cdn.mos.cms.futurecdn.net/n9iyv7AjRiP5b2oYX6PLhU-2100-80.jpg" alt="One of the winning photos from the European Photo Awards" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">08</span><span class="kw">Awards</span></div>
+  <span class="label">Photography</span>
+  <h2>European Photo Award winners: a cathedral wedding and a lighthouse at night</h2>
+  <p class="why">The Saal Digital European Photo Awards named six winners, from a wedding in a Munich church to a long exposure of a Breton lighthouse and a glass still life. Each photographer won $2,000 in vouchers.</p>
+  <div class="links"><a class="src" href="https://www.digitalcameraworld.com/photography/awards-and-competitions/a-grand-wedding-beaming-lighthouse-and-inquisitive-monkey-saals-european-photo-award-winners-are-in">Read the original at Digital Camera World</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#831843,#ec4899)"><span class="card-emoji">📬</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#ec4899">Kindness</span>
-    <h3 class="card-headline">Postal Worker Delivers Mail — And Reunites Lost Dog With Family</h3>
-    <p class="card-deck">A Detroit letter carrier's daily kindness and sharp memory brought a family's beloved pet home after two years.</p>
-    <div class="card-text"><p>Marcus Webb has delivered mail on Detroit's east side for 19 years, and in that time he has become something of a neighbourhood institution — the man who knows every dog on his route by name. So when he spotted a collie mix named Charlie at a rescue shelter's adoption event in March, something clicked. 'I knew that dog,' Marcus told local news station WXYZ. 'I'd delivered to that house for years.'</p><p>Marcus took a photo, knocked on the family's door on his very next shift, and within 24 hours the Rodriguez family — who had put up flyers and never stopped searching after Charlie disappeared during a thunderstorm in 2024 — were reunited with their pet in a tearful front-porch scene that a neighbour captured on video.</p><p>The clip was shared hundreds of thousands of times, and the US Postal Service formally recognised Marcus with its highest community service commendation. 'I just pay attention,' he shrugged. 'It's what the job's about.'</p></div>
-    <a class="source" href="https://www.wxyz.com/" target="_blank" rel="noopener">WXYZ Detroit</a>
-  </div>
+<article class="photo">
+  <div class="visual"><span class="num">09</span><span class="kw">Film</span></div>
+  <span class="label">Photography</span>
+  <h2>Kodak is bringing microfilm back</h2>
+  <p class="why">Two years after the last supplier quit, Kodak plans eight microfilm formats for 2027, built to keep copies of records safe for about 500 years. It needs no power or updates and is very hard to hack or alter.</p>
+  <div class="links"><a class="src" href="https://www.digitalcameraworld.com/cameras/storage/even-storage-is-going-analog-amid-the-rising-cost-of-data-storage-kodak-is-bringing-back-microfilm-two-years-after-the-worlds-last-supplier-quit">Read the original at Digital Camera World</a></div>
 </article>
-<article class="card">
-  <div class="card-img" style="background:linear-gradient(135deg,#052e16,#16a34a)"><span class="card-emoji">🐧</span></div>
-  <div class="card-content">
-    <span class="badge" style="background:#16a34a">Animals</span>
-    <h3 class="card-headline">Penguins Make Surprise Comeback on South African Beaches</h3>
-    <p class="card-deck">African penguin population in the Western Cape has jumped 22 percent following a landmark fishing exclusion zone.</p>
-    <div class="card-text"><p>The African penguin was, not long ago, sliding quietly toward extinction. Populations had plummeted by 97 percent since the early 20th century, driven by overfishing that stripped their feeding grounds bare. But a bold experiment by South African conservation authorities — establishing fish-exclusion zones around key colonies near Cape Town in 2022 — has begun delivering dramatic results.</p><p>The latest census data, released in April 2026 by BirdLife South Africa, shows a 22 percent increase in breeding pairs at Boulders Beach and Stony Point over the past 18 months. Chick survival rates have nearly doubled as parent birds return from foraging expeditions faster and better fed.</p><p>Celebrations broke out among the researchers who have spent years advocating for the exclusion zones, fighting fierce opposition from the fishing industry. 'Penguins are funny, charismatic birds,' said Dr. Lorien Pichegru, grinning at a monitor showing live nest-camera footage. 'They deserve a world that has space for them. Today, at least, the world agrees.'</p></div>
-    <a class="source" href="https://www.birdlife.org.za/" target="_blank" rel="noopener">BirdLife South Africa</a>
-  </div>
+<article class="photo">
+  <div class="visual"><img src="https://cdn.mos.cms.futurecdn.net/e8J5DJpMmN2S2sekbcP33F-2090-80.jpg" alt="Meteors streaking across a night sky" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">10</span><span class="kw">Night sky</span></div>
+  <span class="label">Photography</span>
+  <h2>The Geminids peak this weekend, with a dark sky</h2>
+  <p class="why">The year&#x27;s best meteor shower is best seen overnight on December 13 to 14, and the crescent moon sets early. Under dark skies you could see around 50 meteors an hour, a great chance for a long-exposure shot.</p>
+  <div class="links"><a class="src" href="https://www.digitalcameraworld.com/photography/astrophotography/dont-miss-your-chance-to-photograph-the-geminids-this-weekend-the-best-meteor-shower-of-the-year">Read the original at Digital Camera World</a></div>
 </article>
-</div>
 </main>
-<footer>
-  <strong>The Morning Sunshine</strong> · All the news that’s fit to smile about<br>
-  Published daily at 7 AM · Powered by real good news &amp; ☀️ ·
-  <a href="https://github.com/mpechuk/morning-sunshine-">GitHub</a>
-</footer>
+
+<section aria-labelledby="local-head">
+  <div class="section-head">
+    <h3 id="local-head">Henderson and Las Vegas</h3>
+    <p>The main local stories from the last two days.</p>
+  </div>
+  <div class="grid">
+<article class="local">
+  <div class="visual"><img src="https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/YN4SCFETSZEZ3LSJBOZN3IWEUI.png?auth=a9b175ebfc248f90e6d1ef15bb1ca71e983209320116a9ec098c677be04f536d&amp;width=1200&amp;height=600&amp;smart=true" alt="Traffic on the 215 beltway in Henderson" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">01</span><span class="kw">Roads</span></div>
+  <span class="label">Henderson</span>
+  <h2>Henderson plans to widen westbound 215 near Stephanie Street</h2>
+  <p class="why">The city presented a plan to add lanes to westbound 215 between Stephanie Street and the I-11 interchange, along with ramp work and new striping, to ease congestion. Public comment is open through January 15.</p>
+  <div class="links"><a class="src" href="https://www.fox5vegas.com/2026/12/11/henderson-outlines-plan-widen-stretch-westbound-215-beltway/">Read the original at FOX5</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://ewscripps.brightspotcdn.com/dims4/default/6bd7c56/2147483647/strip/true/crop/2362x1240+0+223/resize/1200x630!/quality/90/?url=https%3A%2F%2Fewscripps.brightspotcdn.com%2F87%2F2b%2F080c94e34536b170127e9b05e7e5%2Fap-17153568632331.jpg" alt="Nevada state offices" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">02</span><span class="kw">State systems</span></div>
+  <span class="label">Nevada</span>
+  <h2>Nevada&#x27;s payment system is offline after suspicious activity</h2>
+  <p class="why">The state took CORE.NV, the system it uses to pay bills and manage funds, offline this week and says there is no sign data was compromised. State paychecks are expected on time, but some child care and foster family payments may be delayed, and officials warn of phishing emails that mention it.</p>
+  <div class="links"><a class="src" href="https://www.ktnv.com/news/state-system-taken-offline-after-operator-detects-suspicious-activity">Read the original at KTNV</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://ewscripps.brightspotcdn.com/dims4/default/e2288ca/2147483647/strip/true/crop/1280x672+0+0/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F42%2Fad%2F3ed6e8cc49948637b03ed3641460%2Fposter-b1415d961feb4ba482d55d6d96beb723.jpg" alt="The Colorado River water users conference" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">03</span><span class="kw">Water</span></div>
+  <span class="label">Las Vegas</span>
+  <h2>Federal officials urge Nevada to negotiate, not sue, over the Colorado River</h2>
+  <p class="why">At the Colorado River water users&#x27; conference at Caesars Palace, Interior officials said Nevada should stay at the table over possible water cuts. The Southern Nevada Water Authority&#x27;s general manager said years of talks reached no agreement, and Nevada&#x27;s lawsuit from August continues.</p>
+  <div class="links"><a class="src" href="https://www.ktnv.com/news/feds-nevada-should-stay-at-negotiating-table-not-sue">Read the original at KTNV</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://ewscripps.brightspotcdn.com/dims4/default/174521e/2147483647/strip/true/crop/5220x2741+0+536/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2Fd8%2F47%2Fec95d6e94a4281be8ef60350ec78%2Fap17103744766850.jpg" alt="Bill Foley" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">04</span><span class="kw">Sports</span></div>
+  <span class="label">Las Vegas</span>
+  <h2>Bill Foley pulls his bid for a Las Vegas NBA team</h2>
+  <p class="why">Foley&#x27;s group paused its pursuit after reports that an NBA committee would back a rival bid that includes Raiders and Aces owner Mark Davis. If the league&#x27;s owners approve that bid, Las Vegas could have a team by 2029.</p>
+  <div class="links"><a class="src" href="https://www.ktnv.com/news/bill-foley-pulls-bid-for-nba-expansion-team-in-las-vegas">Read the original at KTNV</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/MSI5X2BF4NFZDI5IE3IQFEVHPM.jpg?auth=e6fbc44c6f81e1762eff1b3f3dbd13391f30acca9f70b93496aeec8c57525348&amp;width=1200&amp;height=600&amp;smart=true" alt="Stuffed animals covering the ice at a Silver Knights game" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">05</span><span class="kw">Community</span></div>
+  <span class="label">Henderson</span>
+  <h2>Silver Knights fans toss 6,067 stuffed animals for the Salvation Army</h2>
+  <p class="why">Fans at Lee&#x27;s Family Forum threw teddy bears onto the ice after the first Henderson goal on December 9, in a 3-0 win over Bakersfield. The team says its toy toss has given more than 35,000 stuffed animals since 2021.</p>
+  <div class="links"><a class="src" href="https://www.fox5vegas.com/2026/12/11/henderson-silver-knights-collect-over-6000-stuffed-animals-during-annual-lucky-launch/">Read the original at FOX5</a></div>
+</article>
+  </div>
+</section>
+
+<footer>Good news daily. Ten stories picked each morning, plus local news for Henderson and Las Vegas, with links to the original reporting.</footer>
+</div>
 </body>
 </html>
