@@ -63,17 +63,29 @@ a.src{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px soli
 a.src:hover{color:var(--red)}
 footer{margin-top:64px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
 footer a{color:var(--muted)}
+nav.sections{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 0;border-bottom:2px solid var(--rule)}
+nav.sections a{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding:4px 0 1px}
+nav.sections a:hover{color:var(--red)}
+nav.sections a[aria-current="page"]{color:var(--red);border-bottom-color:var(--ink)}
+header{line-height:1.5}
+.masthead h1{margin:0}
+h1.page-title{font-size:clamp(28px,5vw,44px);letter-spacing:-0.03em;line-height:1;margin:28px 0 0}
 </style>
 </head>
 <body>
 <div class="wrap">
-<a class="back" href="./">&larr; Back to The Morning Sunshine</a>
 <header>
   <div class="masthead">
-    <a class="brand" href="./">The Morning Sunshine<span>.</span></a>
-    <div class="date">Thursday, December 31</div>
+    <h1>The Morning Sunshine<span>.</span></h1>
+    <div class="date">Thursday, December 31, 2026</div>
   </div>
-  <h1>New board games<span>.</span></h1>
+  <nav class="sections" aria-label="Sections">
+    <a href="index.html">Good news</a>
+    <a href="local.html">Henderson and Las Vegas</a>
+    <a href="events.html">Things to do</a>
+    <a href="boardgames.html" aria-current="page">New board games</a>
+  </nav>
+  <h1 class="page-title">New board games<span>.</span></h1>
   <p class="opener">Photo Club is today's most novel game: you score by taking a real photo of a 3D park diorama that every player keeps rearranging.</p>
   <p class="note">Eight games, most novel first. Each section links to its original pages. Photos belong to the publishers and outlets that published them.</p>
 </header>
