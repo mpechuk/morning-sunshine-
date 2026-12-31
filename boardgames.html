@@ -70,6 +70,14 @@ nav.sections a[aria-current="page"]{color:var(--red);border-bottom-color:var(--i
 header{line-height:1.5}
 .masthead h1{margin:0}
 h1.page-title{font-size:clamp(28px,5vw,44px);letter-spacing:-0.03em;line-height:1;margin:28px 0 0}
+/* daynav */
+nav.daynav{display:flex;flex-wrap:wrap;gap:8px 22px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:13px}
+nav.daynav a,nav.daynav span{font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:2px 0 1px}
+nav.daynav a{color:var(--ink);border-bottom:2px solid var(--red)}
+nav.daynav a:hover{color:var(--red)}
+nav.daynav span.off{color:var(--muted);border-bottom:2px solid transparent}
+nav.daynav .cat{margin-left:auto}
+/* /daynav */
 </style>
 </head>
 <body>
@@ -85,6 +93,10 @@ h1.page-title{font-size:clamp(28px,5vw,44px);letter-spacing:-0.03em;line-height:
     <a href="events.html">Things to do</a>
     <a href="boardgames.html" aria-current="page">New board games</a>
   </nav>
+  <!-- daynav -->
+  <nav class="daynav" aria-label="Board games by day"><span class="off" aria-disabled="true">Previous day</span> <span class="off" aria-disabled="true">Next day</span> <a class="cat" href="games/catalog.html">Catalog</a></nav>
+<!-- /daynav -->
+  
   <h1 class="page-title">New board games<span>.</span></h1>
   <p class="opener">Photo Club is today's most novel game: you score by taking a real photo of a 3D park diorama that every player keeps rearranging.</p>
   <p class="note">Eight games, most novel first. Each section links to its original pages. Photos belong to the publishers and outlets that published them.</p>

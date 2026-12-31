@@ -1,0 +1,103 @@
+{
+  "days": [
+    {
+      "date": "2026-12-31",
+      "page": "games/2026-12-31.html",
+      "games": [
+        {
+          "name": "Photo Club",
+          "anchor": "photo-club",
+          "label": "New",
+          "type": "Family spatial puzzle with a 3D board",
+          "mechanics": [
+            "Inspiration goal cards",
+            "Private goal",
+            "Seasons (advanced)"
+          ]
+        },
+        {
+          "name": "Carcassonne Labyrinth",
+          "anchor": "carcassonne-labyrinth",
+          "label": "New",
+          "type": "Family tile-laying and maze",
+          "mechanics": [
+            "Sliding maze",
+            "Private landscapes",
+            "Fixed length",
+            "Tower scoring",
+            "Advanced game"
+          ]
+        },
+        {
+          "name": "Star Realms Conquest",
+          "anchor": "star-realms-conquest",
+          "label": "Twist",
+          "type": "Deck-building card game",
+          "mechanics": [
+            "Trade row",
+            "Conquest cost",
+            "Persistent engine",
+            "Modular"
+          ]
+        },
+        {
+          "name": "DUST",
+          "anchor": "dust",
+          "label": "Notable",
+          "type": "Narrative card adventure",
+          "mechanics": [
+            "No rulebook",
+            "Three acts",
+            "Replay unlocks"
+          ]
+        },
+        {
+          "name": "Todai-ji",
+          "anchor": "todai-ji",
+          "label": "Notable",
+          "type": "Economic, semi-cooperative",
+          "mechanics": [
+            "Set collection",
+            "Market",
+            "Income",
+            "Contracts",
+            "Semi-cooperative",
+            "Waste and debt"
+          ]
+        },
+        {
+          "name": "Mystery Meat",
+          "anchor": "mystery-meat",
+          "label": "",
+          "type": "Party set collection with challenges",
+          "mechanics": [
+            "Set collection",
+            "Challenge cards",
+            "Sweatband score"
+          ]
+        },
+        {
+          "name": "9 Lives",
+          "anchor": "nine-lives",
+          "label": "",
+          "type": "Push-your-luck card game",
+          "mechanics": [
+            "Running total",
+            "Bust penalty pays the previous player"
+          ]
+        },
+        {
+          "name": "Corker",
+          "anchor": "corker",
+          "label": "",
+          "type": "Economic route and pick-up-and-deliver",
+          "mechanics": [
+            "Exclusive zones",
+            "Falling prices",
+            "Event cards"
+          ]
+        }
+      ]
+    }
+  ]
+}

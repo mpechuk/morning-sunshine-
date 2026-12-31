@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Board games catalog · The Morning Sunshine</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#ffffff;--ink:#111111;--muted:#5a5a5a;--rule:#111111;--hair:#dddddd;--block:#f1f1f1;--red:#e30613}
+@media (prefers-color-scheme: dark){:root{--bg:#111111;--ink:#f2f2f2;--muted:#a8a8a8;--rule:#f2f2f2;--hair:#2c2c2c;--block:#1c1c1c}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+a{color:var(--ink)}
+.back{display:inline-block;font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px;margin-bottom:18px}
+.back:hover{color:var(--red)}
+header{border-top:10px solid var(--rule);padding-top:18px;margin-bottom:28px}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:14px}
+.brand{font-size:clamp(22px,4vw,30px);font-weight:900;letter-spacing:-0.03em;line-height:1;text-decoration:none}
+.brand span{color:var(--red)}
+.date{font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:clamp(40px,9vw,88px);font-weight:900;letter-spacing:-0.035em;line-height:.9;margin:22px 0 0}
+h1 span{color:var(--red)}
+.opener{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin:16px 0 0;max-width:40em}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+nav ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 24px;border-top:2px solid var(--rule)}
+nav li a{display:flex;gap:10px;align-items:center;min-height:46px;text-decoration:none;border-bottom:1px solid var(--hair)}
+nav li a:hover b{color:var(--red)}
+nav .n{font-weight:900;color:var(--red);font-size:14px}
+.tag{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:3px 7px;vertical-align:middle}
+.tag.alt{background:transparent;color:var(--muted);border:1px solid var(--hair)}
+section.game{margin-top:64px;border-top:10px solid var(--rule);padding-top:14px}
+.ghead{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.ghead .num{font-size:clamp(44px,8vw,72px);font-weight:900;line-height:.8;letter-spacing:-0.05em;color:var(--red)}
+h2{font-size:clamp(28px,5vw,44px);font-weight:900;letter-spacing:-0.03em;line-height:1;margin:0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pics{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin:20px 0 0}
+.pics.one{grid-template-columns:minmax(0,1fr);max-width:760px}
+.pics:has(figure:only-child){grid-template-columns:minmax(0,1fr);max-width:760px}
+.pics:empty{display:none}
+@media(max-width:700px){.pics{grid-template-columns:1fr}}
+figure{margin:0}
+.ph{aspect-ratio:16/10;background:var(--block);position:relative;overflow:hidden;border-bottom:8px solid var(--red)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+figcaption a{color:var(--muted)}
+.facts{margin:20px 0 0;padding:14px 16px;background:var(--block);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr));gap:8px 18px;font-size:15px}
+.facts span{display:block;color:var(--muted);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.lede{font-size:clamp(18px,2.4vw,21px);font-weight:500;margin:18px 0 0;max-width:40em}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 36px;margin-top:6px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+h3{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin:24px 0 6px}
+h3.new::after{content:" ★"}
+p{margin:6px 0}
+ul,ol{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+.links{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 18px}
+a.src{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px}
+a.src:hover{color:var(--red)}
+footer{margin-top:64px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+nav.sections{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 0;border-bottom:2px solid var(--rule)}
+nav.sections a{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding:4px 0 1px}
+nav.sections a:hover{color:var(--red)}
+nav.sections a[aria-current="page"]{color:var(--red);border-bottom-color:var(--ink)}
+header{line-height:1.5}
+.masthead h1{margin:0}
+h1.page-title{font-size:clamp(28px,5vw,44px);letter-spacing:-0.03em;line-height:1;margin:28px 0 0}
+/* daynav */
+nav.daynav{display:flex;flex-wrap:wrap;gap:8px 22px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:13px}
+nav.daynav a,nav.daynav span{font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:2px 0 1px}
+nav.daynav a{color:var(--ink);border-bottom:2px solid var(--red)}
+nav.daynav a:hover{color:var(--red)}
+nav.daynav span.off{color:var(--muted);border-bottom:2px solid transparent}
+nav.daynav .cat{margin-left:auto}
+/* /daynav */
+
+.games,.mechs{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:0 28px}
+.games li,.mechs li{border-bottom:1px solid var(--hair);padding:10px 0}
+.games a,.mechs a{text-decoration:none}
+.games a:hover b,.mechs a:hover{color:var(--red)}
+.m{font-size:14px;color:var(--muted);margin-top:2px}
+.none{font-style:italic}
+.when{font-size:12px;color:var(--muted)}
+section.day{margin-top:44px;border-top:10px solid var(--rule);padding-top:12px}
+section.day h2 a{text-decoration:none}
+.cnt{font-size:13px;color:var(--muted);margin:4px 0 0}
+h2.big{margin-top:64px;border-top:10px solid var(--rule);padding-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="masthead">
+    <h1>The Morning Sunshine<span>.</span></h1>
+    <div class="date">Thursday, December 31, 2026</div>
+  </div>
+  <nav class="sections" aria-label="Sections">
+    <a href="../index.html">Good news</a>
+    <a href="../local.html">Henderson and Las Vegas</a>
+    <a href="../events.html">Things to do</a>
+    <a href="../boardgames.html">New board games</a>
+  </nav>
+  <nav class="daynav" aria-label="Catalog sections"><a href="#days">By day</a> <a href="#mechanics">By mechanic</a> <a class="cat" href="catalog.json">Data (JSON)</a></nav>
+  <h1 class="page-title">Board games catalog<span>.</span></h1>
+  <p class="opener">Every game from the daily board games page: 8 games over 1 day, newest first.</p>
+  <p class="note">Mechanics are the ones each day's page names. Games whose page names none are marked.</p>
+</header>
+<main>
+<div id="days"><section class="day" id="d2026-12-31"><h2><a href="2026-12-31.html">Thursday, December 31, 2026</a></h2><p class="cnt">8 games</p><ul class="games"><li><a href="2026-12-31.html#photo-club"><b>Photo Club</b></a> <span class="tag alt">New</span><div class="m">Inspiration goal cards, Private goal, Seasons (advanced)</div></li><li><a href="2026-12-31.html#carcassonne-labyrinth"><b>Carcassonne Labyrinth</b></a> <span class="tag alt">New</span><div class="m">Sliding maze, Private landscapes, Fixed length, Tower scoring, Advanced game</div></li><li><a href="2026-12-31.html#star-realms-conquest"><b>Star Realms Conquest</b></a> <span class="tag alt">Twist</span><div class="m">Trade row, Conquest cost, Persistent engine, Modular</div></li><li><a href="2026-12-31.html#dust"><b>DUST</b></a> <span class="tag alt">Notable</span><div class="m">No rulebook, Three acts, Replay unlocks</div></li><li><a href="2026-12-31.html#todai-ji"><b>Todai-ji</b></a> <span class="tag alt">Notable</span><div class="m">Set collection, Market, Income, Contracts, Semi-cooperative, Waste and debt</div></li><li><a href="2026-12-31.html#mystery-meat"><b>Mystery Meat</b></a><div class="m">Set collection, Challenge cards, Sweatband score</div></li><li><a href="2026-12-31.html#nine-lives"><b>9 Lives</b></a><div class="m">Running total, Bust penalty pays the previous player</div></li><li><a href="2026-12-31.html#corker"><b>Corker</b></a><div class="m">Exclusive zones, Falling prices, Event cards</div></li></ul></section></div>
+<h2 class="big" id="mechanics">By mechanic</h2>
+<ul class="mechs"><li><b>Advanced game</b><div class="m"><a href="2026-12-31.html#carcassonne-labyrinth">Carcassonne Labyrinth</a> <span class="when">Dec 31</span></div></li><li><b>Bust penalty pays the previous player</b><div class="m"><a href="2026-12-31.html#nine-lives">9 Lives</a> <span class="when">Dec 31</span></div></li><li><b>Challenge cards</b><div class="m"><a href="2026-12-31.html#mystery-meat">Mystery Meat</a> <span class="when">Dec 31</span></div></li><li><b>Conquest cost</b><div class="m"><a href="2026-12-31.html#star-realms-conquest">Star Realms Conquest</a> <span class="when">Dec 31</span></div></li><li><b>Contracts</b><div class="m"><a href="2026-12-31.html#todai-ji">Todai-ji</a> <span class="when">Dec 31</span></div></li><li><b>Event cards</b><div class="m"><a href="2026-12-31.html#corker">Corker</a> <span class="when">Dec 31</span></div></li><li><b>Exclusive zones</b><div class="m"><a href="2026-12-31.html#corker">Corker</a> <span class="when">Dec 31</span></div></li><li><b>Falling prices</b><div class="m"><a href="2026-12-31.html#corker">Corker</a> <span class="when">Dec 31</span></div></li><li><b>Fixed length</b><div class="m"><a href="2026-12-31.html#carcassonne-labyrinth">Carcassonne Labyrinth</a> <span class="when">Dec 31</span></div></li><li><b>Income</b><div class="m"><a href="2026-12-31.html#todai-ji">Todai-ji</a> <span class="when">Dec 31</span></div></li><li><b>Inspiration goal cards</b><div class="m"><a href="2026-12-31.html#photo-club">Photo Club</a> <span class="when">Dec 31</span></div></li><li><b>Market</b><div class="m"><a href="2026-12-31.html#todai-ji">Todai-ji</a> <span class="when">Dec 31</span></div></li><li><b>Modular</b><div class="m"><a href="2026-12-31.html#star-realms-conquest">Star Realms Conquest</a> <span class="when">Dec 31</span></div></li><li><b>No rulebook</b><div class="m"><a href="2026-12-31.html#dust">DUST</a> <span class="when">Dec 31</span></div></li><li><b>Persistent engine</b><div class="m"><a href="2026-12-31.html#star-realms-conquest">Star Realms Conquest</a> <span class="when">Dec 31</span></div></li><li><b>Private goal</b><div class="m"><a href="2026-12-31.html#photo-club">Photo Club</a> <span class="when">Dec 31</span></div></li><li><b>Private landscapes</b><div class="m"><a href="2026-12-31.html#carcassonne-labyrinth">Carcassonne Labyrinth</a> <span class="when">Dec 31</span></div></li><li><b>Replay unlocks</b><div class="m"><a href="2026-12-31.html#dust">DUST</a> <span class="when">Dec 31</span></div></li><li><b>Running total</b><div class="m"><a href="2026-12-31.html#nine-lives">9 Lives</a> <span class="when">Dec 31</span></div></li><li><b>Seasons (advanced)</b><div class="m"><a href="2026-12-31.html#photo-club">Photo Club</a> <span class="when">Dec 31</span></div></li><li><b>Semi-cooperative</b><div class="m"><a href="2026-12-31.html#todai-ji">Todai-ji</a> <span class="when">Dec 31</span></div></li><li><b>Set collection</b><div class="m"><a href="2026-12-31.html#todai-ji">Todai-ji</a> <span class="when">Dec 31</span>, <a href="2026-12-31.html#mystery-meat">Mystery Meat</a> <span class="when">Dec 31</span></div></li><li><b>Sliding maze</b><div class="m"><a href="2026-12-31.html#carcassonne-labyrinth">Carcassonne Labyrinth</a> <span class="when">Dec 31</span></div></li><li><b>Sweatband score</b><div class="m"><a href="2026-12-31.html#mystery-meat">Mystery Meat</a> <span class="when">Dec 31</span></div></li><li><b>Three acts</b><div class="m"><a href="2026-12-31.html#dust">DUST</a> <span class="when">Dec 31</span></div></li><li><b>Tower scoring</b><div class="m"><a href="2026-12-31.html#carcassonne-labyrinth">Carcassonne Labyrinth</a> <span class="when">Dec 31</span></div></li><li><b>Trade row</b><div class="m"><a href="2026-12-31.html#star-realms-conquest">Star Realms Conquest</a> <span class="when">Dec 31</span></div></li><li><b>Waste and debt</b><div class="m"><a href="2026-12-31.html#todai-ji">Todai-ji</a> <span class="when">Dec 31</span></div></li></ul>
+</main>
+<footer><a href="../">Back to The Morning Sunshine</a></footer>
+</div>
+</body>
+</html>
