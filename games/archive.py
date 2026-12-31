@@ -108,27 +108,33 @@ def daynav(prev_href, next_href, prev_d, next_d, catalog_href):
 
 
 ICON_RE = re.compile(r"\n?<!-- icon -->.*?<!-- /icon -->", re.S)
-# Tab icon for each page in the repository root. Dated games pages get
-# ../icons/die.svg and the catalog gets ../icons/catalog.svg.
+# Icon set for each page in the repository root (files in icons/, made by
+# icons/make_icons.py). Dated games pages use "die", the catalog "catalog".
 ICONS = {
-    "index.html": ("icons/sun.svg", "icons/sun-180.png"),
-    "local.html": ("icons/pin.svg", None),
-    "events.html": ("icons/calendar.svg", None),
-    "boardgames.html": ("icons/die.svg", None),
+    "index.html": "sun",
+    "local.html": "pin",
+    "events.html": "calendar",
+    "boardgames.html": "die",
 }
 
 
-def icon_block(href, touch=None):
-    lines = [f'<link rel="icon" type="image/svg+xml" href="{href}">']
-    if touch:
-        lines.append(f'<link rel="apple-touch-icon" href="{touch}">')
+def icon_block(name, prefix=""):
+    """Tab icon, iPhone Home Screen icon, Android manifest and theme colour."""
+    i = f"{prefix}icons/{name}"
+    lines = [
+        f'<link rel="icon" type="image/svg+xml" href="{i}.svg">',
+        f'<link rel="apple-touch-icon" sizes="180x180" href="{i}-180.png">',
+        f'<link rel="manifest" href="{i}.webmanifest">',
+        '<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">',
+        '<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">',
+    ]
     return "<!-- icon -->\n" + "\n".join(lines) + "\n<!-- /icon -->"
 
 
-def set_icon(page, href, touch=None):
-    """Put the tab icon link in the page head, replacing any earlier one."""
+def set_icon(page, name, prefix=""):
+    """Put the icon links in the page head, replacing any earlier ones."""
     page = ICON_RE.sub("", page)
-    return page.replace("</head>", icon_block(href, touch) + "\n</head>", 1)
+    return page.replace("</head>", icon_block(name, prefix) + "\n</head>", 1)
 
 
 def set_daynav(page, nav):
@@ -205,7 +211,7 @@ h2.big{margin-top:64px;border-top:10px solid var(--rule);padding-top:12px}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-{icon_block("../icons/catalog.svg")}
+{icon_block("catalog", "../")}
 <style>{style}{extra_css}</style>
 </head>
 <body>
@@ -241,10 +247,10 @@ h2.big{margin-top:64px;border-top:10px solid var(--rule);padding-top:12px}
 def main():
     GAMES.mkdir(exist_ok=True)
     # Tab icons on the root pages (index, local, events, boardgames).
-    for name, (href, touch) in ICONS.items():
-        path = ROOT / name
+    for page_name, icon in ICONS.items():
+        path = ROOT / page_name
         if path.exists():
-            path.write_text(set_icon(path.read_text(encoding="utf-8"), href, touch), encoding="utf-8")
+            path.write_text(set_icon(path.read_text(encoding="utf-8"), icon), encoding="utf-8")
 
     latest_page = LATEST.read_text(encoding="utf-8")
     d = edition_date(latest_page)
@@ -279,7 +285,7 @@ def main():
             datetime.date.fromisoformat(older["date"]) if older else None,
             datetime.date.fromisoformat(newer["date"]) if newer else None,
             "catalog.html")
-        page = set_icon(path.read_text(encoding="utf-8"), "../icons/die.svg")
+        page = set_icon(path.read_text(encoding="utf-8"), "die", "../")
         path.write_text(set_daynav(page, nav), encoding="utf-8")
 
     # The latest page: previous day is the newest older entry, no next day.
