@@ -10,7 +10,8 @@ It is safe to run more than once a day. It:
   2. saves a dated copy as games/YYYY-MM-DD.html (links adjusted for the folder),
   3. adds that day's games and mechanics to games/catalog.json,
   4. refreshes the Previous day / Next day / Catalog row on every page,
-  5. rebuilds games/catalog.html.
+  5. rebuilds games/catalog.html,
+  6. makes sure every page has its tab icon (see ICONS below).
 
 Games that already appeared on an earlier day are reported as repeats.
 Only the Python standard library is used.
@@ -28,7 +29,7 @@ LATEST = ROOT / "boardgames.html"
 CATALOG_JSON = GAMES / "catalog.json"
 CATALOG_HTML = GAMES / "catalog.html"
 
-DAYNAV_RE = re.compile(r"\n?<!-- daynav -->.*?<!-- /daynav -->", re.S)
+DAYNAV_RE = re.compile(r"\n?[ \t]*<!-- daynav -->.*?<!-- /daynav -->", re.S)
 DAYNAV_CSS_RE = re.compile(r"\n?/\* daynav \*/.*?/\* /daynav \*/", re.S)
 DAYNAV_CSS = """/* daynav */
 nav.daynav{display:flex;flex-wrap:wrap;gap:8px 22px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:13px}
@@ -106,6 +107,30 @@ def daynav(prev_href, next_href, prev_d, next_d, catalog_href):
             f'<a class="cat" href="{catalog_href}">Catalog</a></nav>\n<!-- /daynav -->')
 
 
+ICON_RE = re.compile(r"\n?<!-- icon -->.*?<!-- /icon -->", re.S)
+# Tab icon for each page in the repository root. Dated games pages get
+# ../icons/die.svg and the catalog gets ../icons/catalog.svg.
+ICONS = {
+    "index.html": ("icons/sun.svg", "icons/sun-180.png"),
+    "local.html": ("icons/pin.svg", None),
+    "events.html": ("icons/calendar.svg", None),
+    "boardgames.html": ("icons/die.svg", None),
+}
+
+
+def icon_block(href, touch=None):
+    lines = [f'<link rel="icon" type="image/svg+xml" href="{href}">']
+    if touch:
+        lines.append(f'<link rel="apple-touch-icon" href="{touch}">')
+    return "<!-- icon -->\n" + "\n".join(lines) + "\n<!-- /icon -->"
+
+
+def set_icon(page, href, touch=None):
+    """Put the tab icon link in the page head, replacing any earlier one."""
+    page = ICON_RE.sub("", page)
+    return page.replace("</head>", icon_block(href, touch) + "\n</head>", 1)
+
+
 def set_daynav(page, nav):
     page = DAYNAV_RE.sub("", page)
     page = DAYNAV_CSS_RE.sub("", page)
@@ -124,6 +149,7 @@ def to_archive(page):
     for f in ("index.html", "local.html", "events.html", "boardgames.html"):
         page = page.replace(f'href="{f}"', f'href="../{f}"')
     page = page.replace('href="./"', 'href="../"')
+    page = page.replace('href="icons/', 'href="../icons/')
     # in the archive the "New board games" link goes to the newest page, not this one
     page = page.replace('href="../boardgames.html" aria-current="page"', 'href="../boardgames.html"')
     return page
@@ -179,6 +205,7 @@ h2.big{margin-top:64px;border-top:10px solid var(--rule);padding-top:12px}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+{icon_block("../icons/catalog.svg")}
 <style>{style}{extra_css}</style>
 </head>
 <body>
@@ -213,6 +240,12 @@ h2.big{margin-top:64px;border-top:10px solid var(--rule);padding-top:12px}
 
 def main():
     GAMES.mkdir(exist_ok=True)
+    # Tab icons on the root pages (index, local, events, boardgames).
+    for name, (href, touch) in ICONS.items():
+        path = ROOT / name
+        if path.exists():
+            path.write_text(set_icon(path.read_text(encoding="utf-8"), href, touch), encoding="utf-8")
+
     latest_page = LATEST.read_text(encoding="utf-8")
     d = edition_date(latest_page)
     games = extract_games(latest_page)
@@ -246,7 +279,8 @@ def main():
             datetime.date.fromisoformat(older["date"]) if older else None,
             datetime.date.fromisoformat(newer["date"]) if newer else None,
             "catalog.html")
-        path.write_text(set_daynav(path.read_text(encoding="utf-8"), nav), encoding="utf-8")
+        page = set_icon(path.read_text(encoding="utf-8"), "../icons/die.svg")
+        path.write_text(set_daynav(page, nav), encoding="utf-8")
 
     # The latest page: previous day is the newest older entry, no next day.
     older = next((x for x in days if x["date"] < d.isoformat()), None)
