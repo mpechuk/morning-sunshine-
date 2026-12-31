@@ -3,7 +3,7 @@
 This folder keeps every day's board games page and a catalog of all games.
 
 - `YYYY-MM-DD.html`: that day's board games page, frozen. Its links point up one folder (`../index.html` and so on).
-- `catalog.json`: one entry per day with the date, the page path, and each game's name, type and mechanics (taken from the "Mechanics" list on that day's page; an empty list means the page named none).
+- `catalog.json`: one entry per day with the date, the page path, and each game's name, type and mechanics (taken from each game's `<ul class="mechanics">` on that day's page, or from the bold labels in its "Mechanics" list on older pages; an empty list means the page named none).
 - `catalog.html`: the catalog page, days newest first, plus a "By mechanic" list.
 - `archive.py`: does all of the upkeep below.
 

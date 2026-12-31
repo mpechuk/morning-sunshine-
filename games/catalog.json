@@ -10,9 +10,10 @@
           "label": "New",
           "type": "Family spatial puzzle with a 3D board",
           "mechanics": [
-            "Inspiration goal cards",
-            "Private goal",
-            "Seasons (advanced)"
+            "Pattern Building",
+            "Hidden Objectives",
+            "Contracts",
+            "3D Board"
           ]
         },
         {
@@ -21,11 +22,10 @@
           "label": "New",
           "type": "Family tile-laying and maze",
           "mechanics": [
-            "Sliding maze",
-            "Private landscapes",
-            "Fixed length",
-            "Tower scoring",
-            "Advanced game"
+            "Tile Placement",
+            "Modular Board",
+            "Grid Movement",
+            "Solo / Solitaire Game"
           ]
         },
         {
@@ -34,10 +34,9 @@
           "label": "Twist",
           "type": "Deck-building card game",
           "mechanics": [
-            "Trade row",
-            "Conquest cost",
-            "Persistent engine",
-            "Modular"
+            "Deck Building",
+            "Open Drafting",
+            "Take That"
           ]
         },
         {
@@ -46,9 +45,9 @@
           "label": "Notable",
           "type": "Narrative card adventure",
           "mechanics": [
-            "No rulebook",
-            "Three acts",
-            "Replay unlocks"
+            "Narrative Choice / Paragraph",
+            "Scenario / Mission / Campaign Game",
+            "Solo / Solitaire Game"
           ]
         },
         {
@@ -57,12 +56,11 @@
           "label": "Notable",
           "type": "Economic, semi-cooperative",
           "mechanics": [
-            "Set collection",
+            "Set Collection",
             "Market",
             "Income",
             "Contracts",
-            "Semi-cooperative",
-            "Waste and debt"
+            "Semi-Cooperative Game"
           ]
         },
         {
@@ -71,9 +69,9 @@
           "label": "",
           "type": "Party set collection with challenges",
           "mechanics": [
-            "Set collection",
-            "Challenge cards",
-            "Sweatband score"
+            "Set Collection",
+            "Take That",
+            "Physical Challenges"
           ]
         },
         {
@@ -82,8 +80,9 @@
           "label": "",
           "type": "Push-your-luck card game",
           "mechanics": [
-            "Running total",
-            "Bust penalty pays the previous player"
+            "Push Your Luck",
+            "Hand Management",
+            "Take That"
           ]
         },
         {
@@ -92,9 +91,12 @@
           "label": "",
           "type": "Economic route and pick-up-and-deliver",
           "mechanics": [
-            "Exclusive zones",
-            "Falling prices",
-            "Event cards"
+            "Pick-up and Deliver",
+            "Action Points",
+            "Area Movement",
+            "Dice Rolling",
+            "Market",
+            "Events"
           ]
         }
       ]

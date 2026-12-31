@@ -46,6 +46,9 @@ def strip_tags(s):
 
 
 def edition_date(page):
+    t = re.search(r'<time class="date" datetime="(\d{4}-\d{2}-\d{2})"', page)
+    if t:
+        return datetime.date.fromisoformat(t.group(1))
     m = re.search(r'<div class="date">([^<]+)</div>', page)
     if not m:
         sys.exit("boardgames.html has no edition date")
@@ -61,7 +64,27 @@ def short(d):
 
 
 def extract_games(page):
+    # Newer pages: <article class="game" data-name=...> with <ul class="mechanics">.
     games = []
+    for m in re.finditer(r'<article class="game" id="([^"]+)"([^>]*)>(.*?)</article>', page, re.S):
+        anchor, attrs, body = m.group(1), m.group(2), m.group(3)
+        dn = re.search(r'data-name="([^"]*)"', attrs)
+        h2 = re.search(r"<h2[^>]*>(.*?)</h2>", body, re.S)
+        name = html.unescape(dn.group(1)) if dn else (strip_tags(h2.group(1)) if h2 else anchor)
+        tag = re.search(r'class="ghead".*?<span class="tag[^"]*">(.*?)</span>', body, re.S)
+        typ = re.search(r"<span>Type</span>(.*?)</div>", body, re.S)
+        ul = re.search(r'<ul class="mechanics"[^>]*>(.*?)</ul>', body, re.S)
+        mechanics = [strip_tags(x) for x in re.findall(r"<li>(.*?)</li>", ul.group(1), re.S)] if ul else []
+        games.append({
+            "name": name,
+            "anchor": anchor,
+            "label": strip_tags(tag.group(1)) if tag else "",
+            "type": strip_tags(typ.group(1)) if typ else "",
+            "mechanics": [x for x in mechanics if x],
+        })
+    if games:
+        return games
+    # Older pages: <section class="game"> with a "Mechanics" list of bold labels.
     for m in re.finditer(r'<section class="game" id="([^"]+)">(.*?)</section>', page, re.S):
         anchor, body = m.group(1), m.group(2)
         h2 = re.search(r"<h2>(.*?)</h2>", body, re.S)
