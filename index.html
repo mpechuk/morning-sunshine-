@@ -49,6 +49,10 @@ a.src:hover{color:var(--red)}
 .section-head p{font-size:14px;color:var(--muted);margin:8px 0 0}
 footer{margin-top:48px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
 .visual:has(img) .num,.visual:has(img) .kw{visibility:hidden}
+nav.sections{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 0;border-bottom:2px solid var(--rule)}
+nav.sections a{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding:4px 0 1px}
+nav.sections a:hover{color:var(--red)}
+#news,#local,#events{scroll-margin-top:16px}
 
 </style>
 </head>
@@ -59,11 +63,17 @@ footer{margin-top:48px;border-top:2px solid var(--rule);padding-top:12px;font-si
     <h1>The Morning Sunshine<span>.</span></h1>
     <div class="date">Thursday, December 31, 2026</div>
   </div>
+  <nav class="sections" aria-label="Sections">
+    <a href="#news">Good news</a>
+    <a href="#local">Henderson and Las Vegas</a>
+    <a href="#events">Things to do</a>
+    <a href="boardgames.html">New board games</a>
+  </nav>
   <p class="opener">Good morning. To close out 2026: a blood test that catches missed Alzheimer&#x27;s diagnoses, a galaxy made almost entirely of Big Bang leftovers, and the Library of Congress nearly done scanning its Great Depression photo archive.</p>
   <p class="note">Each story links to its original page. Photos belong to the outlets that published them.</p>
 </header>
 
-<main class="grid">
+<main class="grid" id="news">
 <article class="tech">
   <div class="visual"><img src="https://www.sciencedaily.com/images/1920/alzheimers-disease-fda-blood-test.webp" alt="A blood test catches 3 out of 4 Alzheimer&#x27;s misdiagnoses" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">01</span><span class="kw">Medical tech</span></div>
   <span class="label">Tech</span>
@@ -136,7 +146,7 @@ footer{margin-top:48px;border-top:2px solid var(--rule);padding-top:12px;font-si
 </article>
 </main>
 
-<section aria-labelledby="local-head">
+<section id="local" aria-labelledby="local-head">
   <div class="section-head">
     <h3 id="local-head">Henderson and Las Vegas</h3>
     <p>The main local stories from the last day or two.</p>
@@ -173,7 +183,7 @@ footer{margin-top:48px;border-top:2px solid var(--rule);padding-top:12px;font-si
   </div>
 </section>
 
-<section aria-labelledby="todo-head">
+<section id="events" aria-labelledby="todo-head">
   <div class="section-head">
     <h3 id="todo-head">Things to do</h3>
     <p>Events in the coming week. Holiday hours can change, so check the event page before you go.</p>

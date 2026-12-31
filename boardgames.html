@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Morning Sunshine: new board games for Thursday, December 31, 2026, with an in-depth look at how each one plays and what is new.">
+<title>New board games · The Morning Sunshine · Thursday, December 31, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#ffffff;--ink:#111111;--muted:#5a5a5a;--rule:#111111;--hair:#dddddd;--block:#f1f1f1;--red:#e30613}
+@media (prefers-color-scheme: dark){:root{--bg:#111111;--ink:#f2f2f2;--muted:#a8a8a8;--rule:#f2f2f2;--hair:#2c2c2c;--block:#1c1c1c}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+a{color:var(--ink)}
+.back{display:inline-block;font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px;margin-bottom:18px}
+.back:hover{color:var(--red)}
+header{border-top:10px solid var(--rule);padding-top:18px;margin-bottom:28px}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:14px}
+.brand{font-size:clamp(22px,4vw,30px);font-weight:900;letter-spacing:-0.03em;line-height:1;text-decoration:none}
+.brand span{color:var(--red)}
+.date{font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:clamp(40px,9vw,88px);font-weight:900;letter-spacing:-0.035em;line-height:.9;margin:22px 0 0}
+h1 span{color:var(--red)}
+.opener{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin:16px 0 0;max-width:40em}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+nav ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 24px;border-top:2px solid var(--rule)}
+nav li a{display:flex;gap:10px;align-items:center;min-height:46px;text-decoration:none;border-bottom:1px solid var(--hair)}
+nav li a:hover b{color:var(--red)}
+nav .n{font-weight:900;color:var(--red);font-size:14px}
+.tag{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:3px 7px;vertical-align:middle}
+.tag.alt{background:transparent;color:var(--muted);border:1px solid var(--hair)}
+section.game{margin-top:64px;border-top:10px solid var(--rule);padding-top:14px}
+.ghead{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.ghead .num{font-size:clamp(44px,8vw,72px);font-weight:900;line-height:.8;letter-spacing:-0.05em;color:var(--red)}
+h2{font-size:clamp(28px,5vw,44px);font-weight:900;letter-spacing:-0.03em;line-height:1;margin:0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.pics{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin:20px 0 0}
+.pics.one{grid-template-columns:minmax(0,1fr);max-width:760px}
+.pics:has(figure:only-child){grid-template-columns:minmax(0,1fr);max-width:760px}
+.pics:empty{display:none}
+@media(max-width:700px){.pics{grid-template-columns:1fr}}
+figure{margin:0}
+.ph{aspect-ratio:16/10;background:var(--block);position:relative;overflow:hidden;border-bottom:8px solid var(--red)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+figcaption a{color:var(--muted)}
+.facts{margin:20px 0 0;padding:14px 16px;background:var(--block);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr));gap:8px 18px;font-size:15px}
+.facts span{display:block;color:var(--muted);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.lede{font-size:clamp(18px,2.4vw,21px);font-weight:500;margin:18px 0 0;max-width:40em}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 36px;margin-top:6px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+h3{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin:24px 0 6px}
+h3.new::after{content:" ★"}
+p{margin:6px 0}
+ul,ol{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+.links{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 18px}
+a.src{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px}
+a.src:hover{color:var(--red)}
+footer{margin-top:64px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="./">&larr; Back to The Morning Sunshine</a>
+<header>
+  <div class="masthead">
+    <a class="brand" href="./">The Morning Sunshine<span>.</span></a>
+    <div class="date">Thursday, December 31</div>
+  </div>
+  <h1>New board games<span>.</span></h1>
+  <p class="opener">Photo Club is today's most novel game: you score by taking a real photo of a 3D park diorama that every player keeps rearranging.</p>
+  <p class="note">Eight games, most novel first. Each section links to its original pages. Photos belong to the publishers and outlets that published them.</p>
+</header>
+<nav aria-label="Games in this edition"><ol><li><a href="#photo-club"><span class="n">01</span><b>Photo Club</b><span class="tag">New</span></a></li><li><a href="#carcassonne-labyrinth"><span class="n">02</span><b>Carcassonne Labyrinth</b><span class="tag">New</span></a></li><li><a href="#star-realms-conquest"><span class="n">03</span><b>Star Realms Conquest</b><span class="tag alt">Twist</span></a></li><li><a href="#dust"><span class="n">04</span><b>DUST</b><span class="tag alt">Notable</span></a></li><li><a href="#todai-ji"><span class="n">05</span><b>Todai-ji</b><span class="tag alt">Notable</span></a></li><li><a href="#mystery-meat"><span class="n">06</span><b>Mystery Meat</b></a></li><li><a href="#nine-lives"><span class="n">07</span><b>9 Lives</b></a></li><li><a href="#corker"><span class="n">08</span><b>Corker</b></a></li></ol></nav>
+<main>
+<section class="game" id="photo-club">
+<div class="ghead"><span class="num">01</span><h2>Photo Club <span class="tag">New</span></h2></div>
+<div class="pics"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Photo-Club-Game-5-2000x1125.jpg" alt="Photo Club, a board game with a 3D state park diorama" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/find-the-perfect-snapshot-in-the-new-board-game-photo-club/">DVC Games, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:824/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/Photo-Club-Game-5.jpg" alt="Photo Club product image from DVC Games" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/find-the-perfect-snapshot-in-the-new-board-game-photo-club/">DVC Games, via Bleeding Cool</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>DVC Games</div><div><span>Designer</span>Not named yet</div><div><span>Type</span>Family spatial puzzle with a 3D board</div><div><span>Players and time</span>Not announced</div><div><span>Status</span>Pre-order now, release early 2027; price not stated</div><div><span>Announced</span>Dec 31</div></div>
+<p class="lede">Players are members of a high-school photo club on a field trip. The board is a 3D state park, and your score comes from an actual photo you take of it.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Hike: move and/or rotate one 3D piece on the board, such as a tree or an animal.</li><li>Snap: take a real photo from your own seat, with the included camera frame or your phone.</li><li>Do the two actions in either order, then score any inspiration cards your photo satisfies.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Inspiration goal cards:</b> composition targets such as a set number of bushes, no butterflies, or a deer standing between two trees.</li><li><b>Private goal:</b> every photo you take must include your own secret animal. Meeting it earns bonus equipment cards.</li><li><b>Seasons (advanced):</b> season cards stack extra goals and new ways to score, and change the board over time.</li><li><b>Unknown yet:</b> how a photo is checked against a card, player count, length, and what equipment cards do.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Because everyone shares one diorama but shoots from a different seat, a single Hike changes every player&#x27;s picture at once. Choosing the order of Hike and Snap is the core decision: set up your own shot, or first shoot what&#x27;s there and then wreck the angle the next player needs. Your fixed seat turns the shared board into a private puzzle, much like a hand of cards.</p>
+<h3>Interaction</h3><p>Indirect but sharp. You can&#x27;t touch other players&#x27; cards, yet every piece you move changes what their camera sees.</p>
+<h3 class="new">What's new</h3><p>Scoring a 3D scene from each player&#x27;s own point of view is genuinely new. Pattern-goal games such as Calico or Tiny Towns check a flat grid that everyone sees the same way. Here the same board meets different goals depending on where you sit, and the photo is the proof. It&#x27;s a real-world use of perspective as a hidden-information mechanic.</p>
+<h3>Design takeaways</h3><ul><li>Physical point of view can do the job of a hidden hand: the information is in plain sight, but each player sees it differently.</li><li>A move-then-capture pair of actions in free order is a cheap way to make tempo matter without extra rules.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://bleedingcool.com/games/find-the-perfect-snapshot-in-the-new-board-game-photo-club/">Bleeding Cool announcement</a> <a class="src" href="https://dvc.games/products/photoclub">DVC Games product page</a></div>
+</section>
+<section class="game" id="carcassonne-labyrinth">
+<div class="ghead"><span class="num">02</span><h2>Carcassonne Labyrinth <span class="tag">New</span></h2></div>
+<div class="pics"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Carcassonne-Labyrinth-Art-2000x1125.jpg" alt="Carcassonne Labyrinth key art" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/carcassonne-labyrinth-brings-two-tabletop-games-together-as-one/">Ravensburger, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:384/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/Carcassonne-Labyrinth-Contents.jpg" alt="Carcassonne Labyrinth box contents: maze board, land tiles and meeples" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/carcassonne-labyrinth-brings-two-tabletop-games-together-as-one/">Ravensburger, via Bleeding Cool</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>Ravensburger</div><div><span>Designers</span>Klaus-Jürgen Wrede and Max Kobbert</div><div><span>Type</span>Family tile-laying and maze</div><div><span>Players</span>1 to 4</div><div><span>Time and age</span>About 30 min, 8+</div><div><span>Status</span>Out now, $39.99</div></div>
+<p class="lede">A mash-up of Carcassonne and Labyrinth by both original designers. The tile you shove out of the shared maze is the tile you build with.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Insert: draw a land tile, rotate it, and push it into the 4x4 maze at an edge arrow. Exactly one tile pops out the far side (mandatory).</li><li>Move: walk your meeple any distance along roads and through forests, never through cities or meadows (optional). Ending on your current treasure claims it.</li><li>Extend: add the popped-out tile, plus any treasure tile, to your own private landscape, matching edges Carcassonne-style (mandatory). A tile that can&#x27;t fit goes back in the box.</li><li>Complete: finished cities and roads pay shield and treasure tokens (optional).</li></ol>
+<h3>Mechanics</h3><ul><li><b>Sliding maze:</b> as in Labyrinth, each insert changes paths for everyone. A meeple pushed off the board re-enters on the new tile.</li><li><b>Private landscapes:</b> no shared Carcassonne map and no farmers or claims. You build only your own area.</li><li><b>Fixed length:</b> 10 tiles per player in the draw pile, so everyone gets exactly 10 turns.</li><li><b>Tower scoring:</b> at the end you physically stack your tiles and tokens. The tallest tower wins, and the player with the most shields puts a crown on top.</li><li><b>Advanced game:</b> scenario quest cards (most cities, most roads) and a solo mode with score thresholds.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>The push does two jobs at once: it opens or blocks your route to treasure, and it decides which tile you get for your landscape. So the insert you want for the maze may hand you a tile that doesn&#x27;t fit your build, and that trade-off drives every turn. Ten fixed turns keep it tight, and tower height turns every tile and token into one visible score.</p>
+<h3>Interaction</h3><p>Indirect but constant. Every push reshapes the maze for everyone, and grabbing a tile denies it to nobody but changes what&#x27;s left to slide.</p>
+<h3 class="new">What's new</h3><p>The new part is the coupling: the maze&#x27;s ejected tile is your build resource, so one placement is both a movement action and a drafting action. Stacking components into a tower as the score track is also an unusual, tactile end-of-game reveal.</p>
+<h3>Design takeaways</h3><ul><li>Let one action&#x27;s by-product be another system&#x27;s input. Here, a tile leaving the maze feeds your landscape.</li><li>A physical score you can see across the table, like a tower, replaces a score track and makes the finish dramatic.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://www.ravensburger.us/en-US/products/games/family-games/carcassonne-labyrinth-25176">Ravensburger product page</a> <a class="src" href="https://product-files.ravensburger.cloud/manuals/763350.pdf">Rulebook PDF (US)</a> <a class="src" href="https://bleedingcool.com/games/carcassonne-labyrinth-brings-two-tabletop-games-together-as-one/">Bleeding Cool</a></div>
+</section>
+<section class="game" id="star-realms-conquest">
+<div class="ghead"><span class="num">03</span><h2>Star Realms Conquest <span class="tag alt">Twist</span></h2></div>
+<div class="pics"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Star-Realms-Conquest-Box-2000x1125.jpg" alt="Star Realms Conquest box art" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/star-realms-conquest-brings-deck-building-battles-to-space/">Wise Wizard Games, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:600/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/Star-Realms-Conquest-New-Worlds.jpg" alt="Star Realms Conquest: New Worlds add-on pack" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/star-realms-conquest-brings-deck-building-battles-to-space/">Wise Wizard Games, via Bleeding Cool</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>Wise Wizard Games</div><div><span>Designers</span>Darwin Kastle and Rob Dougherty</div><div><span>Type</span>Deck-building card game</div><div><span>Players</span>2 to 4 (5 to 6 with another set)</div><div><span>Time and age</span>About 20 min, 14+</div><div><span>Status</span>Out now, $23.99; New Worlds add-on $9.99</div></div>
+<p class="lede">A standalone Star Realms box that adds Planets, a card type you can&#x27;t buy. You take them with combat instead.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Play cards from your hand to generate trade, combat and authority (health), as in Star Realms.</li><li>Spend trade to buy ships and bases from the five-card trade row.</li><li>Spend combat in one of three ways: hit your opponent, destroy their bases, or conquer a Planet in the trade row.</li><li>A conquered Planet goes straight into play and gives its ability every turn, for free.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Trade row:</b> Planets show up in it alongside ships and bases.</li><li><b>Conquest cost:</b> the more combat a Planet takes, the stronger its ability.</li><li><b>Persistent engine:</b> Planets don't cycle through your deck, so they act like permanent upgrades.</li><li><b>Modular:</b> 12 Planets in the box plus 20 more in New Worlds. Leave them out for classic Star Realms or mix in other sets.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Planets turn combat from a pure damage currency into a second buying currency, so every point of combat now asks: race the opponent down, or invest in an engine that pays every turn? In a two-player race game that&#x27;s a real tempo dilemma, and it opens a new route for combat-heavy decks.</p>
+<h3>Interaction</h3><p>Direct. Combat goes to the opponent or to a shared race for Planets. Leaving a Planet for a turn invites your rival to grab it.</p>
+<h3>What's new</h3><p>Not a new mechanic overall. Ascension already lets you defeat monsters with power for rewards, and Hero Realms has champions that stay in play. The fresh part is giving combat a second permanent sink in Star Realms, where it used to only deal damage.</p>
+<h3>Design takeaways</h3><ul><li>Giving a single-use currency a second, long-term sink creates a now-or-later choice with no new rules overhead.</li><li>Scale the payoff to the cost so players can read a card&#x27;s value at a glance.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://starrealms.com/conquest">Star Realms Conquest page</a> <a class="src" href="https://bleedingcool.com/games/star-realms-conquest-brings-deck-building-battles-to-space/">Bleeding Cool</a></div>
+</section>
+<section class="game" id="dust">
+<div class="ghead"><span class="num">04</span><h2>DUST <span class="tag alt">Notable</span></h2></div>
+<div class="pics"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/DUST-social-2000x1125.jpg" alt="DUST promotional art" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/explore-the-afterlife-with-the-tabletop-game-dust/">DVC Games, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:824/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/DUST-Components-1.jpg" alt="DUST cards and components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/explore-the-afterlife-with-the-tabletop-game-dust/">DVC Games, via Bleeding Cool</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>DVC Games</div><div><span>Designer</span>Not named</div><div><span>Type</span>Narrative card adventure</div><div><span>Players</span>1 or 2</div><div><span>Time and age</span>Not stated</div><div><span>Status</span>Pre-order now, release January 2027; price not stated</div></div>
+<p class="lede">You&#x27;ve died and you&#x27;re crossing a desert purgatory in a storybook-style card adventure with a retro video-game look and a cloth mat.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>The full turn structure isn&#x27;t public yet.</li><li>What is known: you draw cards, make choices in encounters with creatures, lost souls and hand-drawn notes, and manage scarce resources.</li></ol>
+<h3>Mechanics</h3><ul><li><b>No rulebook:</b> you start playing when you open the box and learn the rules from the cards as you meet them.</li><li><b>Three acts:</b> natural stopping points between acts.</li><li><b>Replay unlocks:</b> later plays open new interactions, locations and endings.</li><li><b>Unknown yet:</b> how resources work, how two players interact, and play time.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Teaching through play suits the theme: you, like the dead traveller, don&#x27;t know the rules of the place yet. Unlocks across plays give a reason to go back without a full legacy campaign.</p>
+<h3>Interaction</h3><p>Solo or two-player; the publisher talks about emergent interaction between players but doesn&#x27;t describe it yet.</p>
+<h3>What's new</h3><p>Learn-as-you-play isn&#x27;t new. Unlock! and several legacy games do it, and Gloomhaven: Jaws of the Lion has a tutorial scenario book. Going fully rulebook-free in a replayable card adventure is less common and worth watching.</p>
+<h3>Design takeaways</h3><ul><li>If the theme is about not knowing, let the rules reveal themselves through play.</li><li>Three short acts give a long story natural save points without a save system.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://bleedingcool.com/games/explore-the-afterlife-with-the-tabletop-game-dust/">Bleeding Cool announcement</a> <a class="src" href="https://dvc.games/products/dust">DVC Games product page</a></div>
+</section>
+<section class="game" id="todai-ji">
+<div class="ghead"><span class="num">05</span><h2>Todai-ji <span class="tag alt">Notable</span></h2></div>
+<div class="pics one"><figure><div class="ph"><img src="https://imgcdn.gamefound.com/og-image-fb/projects/8568/e5aae2c3-e01b-4289-b322-e6c959d70b7c.jpg" alt="Todai-ji campaign image from Gamefound" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://gamefound.com/en/projects/giochix/today-ji">Giochix, via Gamefound</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>Giochix</div><div><span>Designer</span>Michele Quondam; art by Paula Simonetti</div><div><span>Type</span>Economic, semi-cooperative</div><div><span>Players</span>2 to 4</div><div><span>Time and age</span>30 to 60 min, 14+</div><div><span>Status</span>On Gamefound from Dec 29 to Jan 21</div></div>
+<p class="lede">In 710 Nara, rival clans of master builders race a deadline to finish the temple and its bronze Great Buddha while the economy collapses.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>The full rules aren&#x27;t public yet.</li><li>What is known: you gather timber, metal and labour, take contracts, and deal with income, waste and debt.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Listed mechanics:</b> set collection, market, income and contracts.</li><li><b>Semi-cooperative:</b> everyone needs the temple finished before time runs out, while each clan competes for itself.</li><li><b>Waste and debt:</b> resource pressure that can drag a builder down.</li><li><b>Unknown yet:</b> how the market prices move, how the deadline is tracked and how the shared loss is decided.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>The tension should come from free-riding: each clan wants others to fund the shared temple while it profits. Debt and waste make that gamble risky.</p>
+<h3>Interaction</h3><p>Semi-cooperative, with indirect competition through a shared market.</p>
+<h3>What's new</h3><p>Semi-coop with a shared loss is known from Archipelago and CO2, but it&#x27;s rare in a 30 to 60 minute economic game. Worth checking once the rules go up.</p>
+<h3>Design takeaways</h3><ul><li>A shared loss is the cheapest way to keep a leader from running away: someone has to pay for the common goal.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://gamefound.com/en/projects/giochix/today-ji">Gamefound campaign</a> <a class="src" href="https://tarsasjatekok.com/tarsasjatek/todai-ji-2026">Game listing with credits</a></div>
+</section>
+<section class="game" id="mystery-meat">
+<div class="ghead"><span class="num">06</span><h2>Mystery Meat </h2></div>
+<div class="pics"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Mystery-Meat-Box-Art-2000x1125.jpg" alt="Mystery Meat box art" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/exploding-kittens-launches-new-chaotic-family-game-mystery-meat/">Exploding Kittens, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://mlpnk72yciwc.i.optimole.com/cqhiHLc.IIZS~2ef73/w:600/h:600/q:75/https://bleedingcool.com/wp-content/uploads/2026/12/Mystery-Meat-Promo-1.jpg" alt="Mystery Meat promotional image" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/exploding-kittens-launches-new-chaotic-family-game-mystery-meat/">Exploding Kittens, via Bleeding Cool</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>Exploding Kittens</div><div><span>Designer</span>Not named</div><div><span>Type</span>Party set collection with challenges</div><div><span>Players</span>Not stated</div><div><span>Time</span>About 20 min, for kids to adults</div><div><span>Status</span>Out now at Target, $20</div></div>
+<p class="lede">Collect matching beef, pork and poultry cards, and survive the challenges that Mystery cards throw at you.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Collect matching meat cards and play the biggest set to win a point.</li><li>Flip a Mystery card to trigger a physical or brain challenge; winning it earns an extra point.</li><li>Action cards can block a rival&#x27;s point late in the game or steal a win.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Set collection:</b> biggest set wins a point.</li><li><b>Challenge cards:</b> physical or mental, with intensity the group can set.</li><li><b>Sweatband score:</b> points are sweat-drop tokens you slide onto a headband you wear.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>The card game is simple, so the challenges carry the energy. Wearing your score makes the leader obvious, which helps the take-that cards find a target.</p>
+<h3>Interaction</h3><p>Direct, with blocks and steals.</p>
+<h3>What's new</h3><p>No new mechanic. The wearable score track is a fun component idea.</p>
+<h3>Design takeaways</h3><ul><li>Put the score on the players&#x27; bodies and the table always knows who to gang up on.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://bleedingcool.com/games/exploding-kittens-launches-new-chaotic-family-game-mystery-meat/">Bleeding Cool</a> <a class="src" href="https://www.target.com/p/exploding-kittens-mystery-meat-board-game/-/A-1011094337">Target listing</a></div>
+</section>
+<section class="game" id="nine-lives">
+<div class="ghead"><span class="num">07</span><h2>9 Lives </h2></div>
+<div class="pics one"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Exploding-Kittens-9-Lives-2000x1125.jpg" alt="9 Lives card game from Exploding Kittens" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://bleedingcool.com/games/exploding-kittens-drops-new-card-game-called-9-lives/">Exploding Kittens, via Bleeding Cool</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>Exploding Kittens</div><div><span>Designer</span>Not named</div><div><span>Type</span>Push-your-luck card game</div><div><span>Players</span>2 to 6</div><div><span>Time and age</span>About 10 min, 8+</div><div><span>Status</span>Out now, $9.99</div></div>
+<p class="lede">Add a card to a shared pile, call the new total, and don&#x27;t be the one who pushes it past 9.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Play a numbered card onto the shared pile and say the running total.</li><li>Or play an action: Reverse, Skip, New Total or Super Steal.</li><li>If you push the total past 9 you bust. The player before you takes the pile into their score, plus four cards from your score pile.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Running total:</b> the counting idea from the classic card game 99, squeezed to a limit of 9.</li><li><b>Bust penalty pays the previous player:</b> setting someone up is the main way to score.</li><li><b>End:</b> the publisher says most points when the deck runs out wins. Bleeding Cool also mentions a three-strikes loss, so the rules text is unclear on this.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>With a limit of 9 nearly every card is risky, so action cards are mostly about handing the danger to the next player.</p>
+<h3>Interaction</h3><p>Direct take-that.</p>
+<h3>What's new</h3><p>Nothing new. It&#x27;s a fast, tighter take on an old counting game.</p>
+<h3>Design takeaways</h3><ul><li>Paying the player who set up a bust, rather than just punishing the one who busts, rewards planning ahead in a luck game.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://www.explodingkittens.com/products/nine-lives">Exploding Kittens product page</a> <a class="src" href="https://bleedingcool.com/games/exploding-kittens-drops-new-card-game-called-9-lives/">Bleeding Cool</a></div>
+</section>
+<section class="game" id="corker">
+<div class="ghead"><span class="num">08</span><h2>Corker </h2></div>
+<div class="pics one"><figure><div class="ph"><img src="https://cdn.grove.wgbh.org/dims4/default/11e7ede/2147483647/strip/true/crop/4284x2410+0+937/resize/1200x675!/quality/70/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4284x4284%20714%200%2Fresize%2F4284x4284%21%2F%3Furl%3Dhttps%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffc%2Fb8%2Fca2729e34577a7e758efa443cace%2Fcorker-brewery.jpeg" alt="Players around a game of Corker at the Vinalhaven Community Brewery" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"></div><figcaption>Image: <a href="https://www.wgbh.org/news/local/2026-12-30/maine-residents-create-new-board-game-about-lobstering-in-penobscot-bay">Nicole Ogrysko / Maine Public, via GBH News</a></figcaption></figure></div>
+<div class="facts"><div><span>Publisher</span>Self-published</div><div><span>Designers</span>Greg Birgfeld and Cindy Wren</div><div><span>Type</span>Economic route and pick-up-and-deliver</div><div><span>Players</span>Not stated (3 in the sample game)</div><div><span>Length</span>20 rounds, one season</div><div><span>Status</span>Final design, no release date yet</div></div>
+<p class="lede">Lobstering on a chart of Penobscot Bay, playtested by Vinalhaven fishermen.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Spend action points to move your boat, set traps, haul traps or repair leaks.</li><li>Hauling: roll one to three dice for your catch.</li><li>Return to one of five harbours to sell.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Exclusive zones:</b> no boat can enter a zone another boat is in, and only one buoy per zone.</li><li><b>Falling prices:</b> lobster prices drop as more are sold.</li><li><b>Event cards:</b> fog freezes coastal and island zones but lets offshore boats still work; the Corker card sets your dice to max; repairs cost a turn.</li><li><b>End:</b> after 20 rounds, most money wins, so you race to haul every trap before the season closes.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Zone exclusivity makes good water a land grab, and falling prices punish selling late, so timing your harbour trips against rivals is the core decision.</p>
+<h3>Interaction</h3><p>Indirect blocking through zones and a shared falling market.</p>
+<h3>What's new</h3><p>No new mechanic, but a close fit between theme and rules shaped by real fishermen.</p>
+<h3>Design takeaways</h3><ul><li>Playtesting with people who live the theme surfaces rules (like fog only freezing inshore boats) that feel right without explanation.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://www.wgbh.org/news/local/2026-12-30/maine-residents-create-new-board-game-about-lobstering-in-penobscot-bay">GBH / Maine Public article</a> <a class="src" href="https://corkerthegame.com">Corker site</a></div>
+</section>
+</main>
+<footer>Built from the publishers' pages, rulebooks where public, and news coverage. Rules that aren't public yet are marked as unknown rather than guessed. <a href="./">Back to The Morning Sunshine</a></footer>
+</div>
+</body>
+</html>
