@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Morning Sunshine: uplifting tech and photography stories, plus Henderson and Las Vegas news and things to do. Thursday, December 31, 2026.">
+<title>The Morning Sunshine · Henderson and Las Vegas · Thursday, December 31, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#ffffff; --ink:#111111; --muted:#5a5a5a; --rule:#111111; --hair:#dddddd; --block:#f1f1f1;
+  --red:#e30613;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#111111; --ink:#f2f2f2; --muted:#a8a8a8; --rule:#f2f2f2; --hair:#2c2c2c; --block:#1c1c1c}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+header{border-top:10px solid var(--rule);padding-top:18px;margin-bottom:28px}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:14px}
+h1{font-size:clamp(40px,9vw,88px);font-weight:900;letter-spacing:-0.035em;line-height:.9;margin:0}
+h1 span{color:var(--red)}
+.date{font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em}
+.opener{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin:16px 0 0;max-width:40em}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:36px 28px}
+article{border-top:2px solid var(--rule);padding-top:14px;display:flex;flex-direction:column}
+.visual{aspect-ratio:16/10;background:var(--block);display:flex;flex-direction:column;justify-content:space-between;padding:16px;margin-bottom:14px;position:relative;overflow:hidden}
+.visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;background:var(--block)}
+.visual .num{font-size:88px;font-weight:900;line-height:.8;letter-spacing:-0.05em;position:relative;z-index:1}
+.visual .kw{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);position:relative;z-index:1}
+.visual::after{content:"";position:absolute;right:0;top:0;width:28%;height:100%;background:var(--red);z-index:0}
+.photo .visual::after{width:100%;height:8px;top:auto;bottom:0;z-index:3}
+.local .visual::after{width:8px;height:100%;left:0;right:auto;z-index:3}
+.label{display:inline-block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:6px}
+h2{font-size:23px;font-weight:800;letter-spacing:-0.015em;line-height:1.15;margin:0 0 10px}
+p.why{margin:0 0 14px;font-size:16px}
+p.when{margin:0 0 8px;font-size:14px;font-weight:700}
+.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px 18px}
+a.src{font-weight:700;font-size:14px;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);align-self:flex-start;padding-bottom:1px}
+a.src:hover{color:var(--red)}
+.section-head{margin:64px 0 24px;border-top:10px solid var(--rule);padding-top:14px}
+.section-head h3{font-size:clamp(28px,5vw,44px);font-weight:900;letter-spacing:-0.03em;line-height:1;margin:0}
+.section-head p{font-size:14px;color:var(--muted);margin:8px 0 0}
+footer{margin-top:48px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
+.visual:has(img) .num,.visual:has(img) .kw{visibility:hidden}
+nav.sections{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 0;border-bottom:2px solid var(--rule)}
+nav.sections a{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding:4px 0 1px}
+nav.sections a:hover{color:var(--red)}
+#news,#local,#events{scroll-margin-top:16px}
+
+nav.sections a[aria-current="page"]{color:var(--red);border-bottom-color:var(--ink)}
+body.section-page .section-head{margin-top:28px}
+</style>
+</head>
+<body class="section-page">
+<div class="wrap">
+<header>
+  <div class="masthead">
+    <h1>The Morning Sunshine<span>.</span></h1>
+    <div class="date">Thursday, December 31, 2026</div>
+  </div>
+  <nav class="sections" aria-label="Sections">
+    <a href="index.html">Good news</a>
+    <a href="local.html" aria-current="page">Henderson and Las Vegas</a>
+    <a href="events.html">Things to do</a>
+    <a href="boardgames.html">New board games</a>
+  </nav>
+  <p class="note">Each story links to its original page. Photos belong to the outlets that published them.</p>
+</header>
+
+<main>
+<section id="local" aria-labelledby="local-head">
+  <div class="section-head">
+    <h3 id="local-head">Henderson and Las Vegas</h3>
+    <p>The main local stories from the last day or two.</p>
+  </div>
+  <div class="grid">
+<article class="local">
+  <div class="visual"><img src="https://gray-kvvu-prod.gtv-cdn.com/resizer/v2/D4UVN3VQVZHRJL2WIPY3I7XMJQ.jpg?auth=71b70a35245a1d8267cbb1faaa1148ef18047791f1ae3fd39d6a6ebe789aeccb&amp;width=1200&amp;height=600&amp;smart=true" alt="I-15 ramps and Strip roads close tonight for New Year&#x27;s Eve" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">01</span><span class="kw">Roads</span></div>
+  <span class="label">Las Vegas</span>
+  <h2>I-15 ramps and Strip roads close tonight for New Year&#x27;s Eve</h2>
+  <p class="why">From 5:30 p.m. Thursday to 5 a.m. Friday, NDOT closes I-15 ramps at Tropicana Avenue and Flamingo Road, the northbound off-ramp at Harmon Avenue, and eastbound Tropicana and Flamingo between Valley View and Las Vegas boulevards. Drivers are asked to follow posted signs and officers and to allow extra time.</p>
+  <div class="links"><a class="src" href="https://www.fox5vegas.com/2026/12/29/ndot-announces-new-years-eve-closures-i-15-tropicana-flamingo/">Read the original at FOX5</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://ewscripps.brightspotcdn.com/dims4/default/ee2f8bc/2147483647/strip/true/crop/1098x576+0+21/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F19%2Fb1%2F2d184dc24a2ab7e1f2d70350d1e8%2Fscreenshot-2026-12-30-at-4-50-53-pm.png" alt="Henderson reports lower crime and big water savings in 2026" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">02</span><span class="kw">City</span></div>
+  <span class="label">Henderson</span>
+  <h2>Henderson reports lower crime and big water savings in 2026</h2>
+  <p class="why">The city and police say violent crime fell 15% and property crime 13% this year, and Henderson saved 91 million gallons of water. Residents told KTNV they want more help with homelessness and finished construction projects in 2027; the first council meeting of the year is Jan. 5.</p>
+  <div class="links"><a class="src" href="https://www.ktnv.com/neighborhoods/henderson/henderson-celebrates-lower-crime-and-water-savings-in-2026-as-residents-push-for-more-in-the-new-year">Read the original at KTNV</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://ewscripps.brightspotcdn.com/dims4/default/f3f3a09/2147483647/strip/true/crop/889x467+0+17/resize/1200x630!/quality/90/?url=http%3A%2F%2Fewscripps-brightspot.s3.amazonaws.com%2F97%2F22%2Fa9d130664f3789f4405af0740581%2F90-1.jpeg" alt="RTC bus fares are set to rise in August as a budget gap looms" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">03</span><span class="kw">Transit</span></div>
+  <span class="label">Las Vegas Valley</span>
+  <h2>RTC bus fares are set to rise in August as a budget gap looms</h2>
+  <p class="why">The RTC projects a shortfall of more than $118 million a year starting as early as 2028, and route cuts could follow then. Starting August 2027, a residential single ride goes from $2 to $2.50, a day pass from $5 to $7 and a monthly pass from $65 to $80.</p>
+  <div class="links"><a class="src" href="https://www.ktnv.com/news/nw-las-vegas-riders-rely-on-rtc-buses-as-118m-budget-shortfall-threatens-future-service-cuts">Read the original at KTNV</a></div>
+</article>
+<article class="local">
+  <div class="visual"><img src="https://ewscripps.brightspotcdn.com/dims4/default/315cbdd/2147483647/strip/true/crop/1280x672+0+24/resize/1200x630!/quality/90/?url=https%3A%2F%2Fcf.cdn.uplynk.com%2Fause1%2Fslices%2Ffe1%2Fb9cd621bb5cc43d8b6bdc641d1acdca8%2Ffe1b68433eb04ee78aab8bb287e41c1a%2Fposter_344baabaf9284984b074004cc3128254.jpg" alt="Regulators delay NV Energy&#x27;s daily demand charge" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()"><span class="num">04</span><span class="kw">Utilities</span></div>
+  <span class="label">Nevada</span>
+  <h2>Regulators delay NV Energy&#x27;s daily demand charge</h2>
+  <p class="why">The Public Utilities Commission voted to postpone the charge, which would have billed customers by their highest 15-minute use each day starting Jan. 1, until NV Energy&#x27;s next general rate case, expected toward the end of 2028. The charge is delayed, not cancelled, and could return then.</p>
+  <div class="links"><a class="src" href="https://www.ktnv.com/news/nevada-regulators-vote-to-delay-nv-energys-daily-demand-charge">Read the original at KTNV</a></div>
+</article>
+  </div>
+</section>
+</main>
+
+<footer>Ten stories picked each morning, plus local news for Henderson and Las Vegas, with links to the original reporting.</footer>
+</div>
+</body>
+</html>
