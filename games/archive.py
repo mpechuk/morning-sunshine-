@@ -11,7 +11,9 @@ It is safe to run more than once a day. It:
   3. adds that day's games and mechanics to games/catalog.json,
   4. refreshes the Previous day / Next day / Catalog row on every page,
   5. rebuilds games/catalog.html,
-  6. makes sure every page has its tab icon (see ICONS below).
+  6. makes sure every page has its tab icon (see ICONS below),
+  7. puts a copy of the top link bar (and the day row, where there is one)
+     at the bottom of every page, just above the footer.
 
 Games that already appeared on an earlier day are reported as repeats.
 Only the Python standard library is used.
@@ -39,6 +41,51 @@ nav.daynav a:hover{color:var(--red)}
 nav.daynav span.off{color:var(--muted);border-bottom:2px solid transparent}
 nav.daynav .cat{margin-left:auto}
 /* /daynav */"""
+
+
+BOTTOMNAV_RE = re.compile(r"\n?[ \t]*<!-- bottomnav -->.*?<!-- /bottomnav -->\n?", re.S)
+BOTTOMNAV_CSS_RE = re.compile(r"\n?/\* bottomnav \*/.*?/\* /bottomnav \*/", re.S)
+BOTTOMNAV_CSS = """/* bottomnav */
+.bottomnav{margin-top:48px;border-top:2px solid var(--rule)}
+.bottomnav nav.sections{border-bottom:1px solid var(--hair,#ddd)}
+.bottomnav nav:last-child{border-bottom:none}
+.bottomnav + footer{margin-top:0}
+/* /bottomnav */"""
+ROOT_PAGES = ("index.html", "local.html", "events.html", "boardgames.html")
+
+
+def set_bottomnav(page):
+    """Copy the top link bar (and the daynav row right after it, if any) to
+    the bottom of the page, just above the footer. Safe to run repeatedly:
+    the copy is rebuilt from the top bar each time. A page that already has a
+    second link bar of its own (the Good news routine writes one) is left as is."""
+    page = BOTTOMNAV_RE.sub("\n", page)
+    page = BOTTOMNAV_CSS_RE.sub("", page)
+    if page.count('<nav class="sections"') > 1:
+        return page
+    i = page.find('<nav class="sections"')
+    j = page.find("</nav>", i)
+    if i < 0 or j < 0:
+        return page
+    j += len("</nav>")
+    parts = [page[i:j].replace('aria-label="Sections"', 'aria-label="Sections (bottom)"')]
+    hdr_end = page.find("</header>", j)
+    k = page.find('<nav class="daynav"', j)
+    if k >= 0 and (hdr_end < 0 or k < hdr_end):
+        m = page.find("</nav>", k) + len("</nav>")
+        day = page[k:m]
+        day = re.sub(r'aria-label="([^"]*)"', r'aria-label="\1 (bottom)"', day, count=1)
+        parts.append(day)
+    block = ('<!-- bottomnav -->\n<div class="bottomnav">\n  ' + "\n  ".join(parts)
+             + "\n</div>\n<!-- /bottomnav -->\n")
+    f = page.find("<footer", page.find("</main>"))
+    if f < 0:
+        f = page.find("</main>")
+        if f < 0:
+            return page
+        f += len("</main>\n")
+    page = page[:f] + block + page[f:]
+    return page.replace("</style>", BOTTOMNAV_CSS + "\n</style>", 1)
 
 
 def strip_tags(s):
@@ -273,7 +320,8 @@ def main():
     for page_name, icon in ICONS.items():
         path = ROOT / page_name
         if path.exists():
-            path.write_text(set_icon(path.read_text(encoding="utf-8"), icon), encoding="utf-8")
+            page = set_bottomnav(set_icon(path.read_text(encoding="utf-8"), icon))
+            path.write_text(page, encoding="utf-8")
 
     latest_page = LATEST.read_text(encoding="utf-8")
     d = edition_date(latest_page)
@@ -309,18 +357,19 @@ def main():
             datetime.date.fromisoformat(newer["date"]) if newer else None,
             "catalog.html")
         page = set_icon(path.read_text(encoding="utf-8"), "die", "../")
-        path.write_text(set_daynav(page, nav), encoding="utf-8")
+        path.write_text(set_bottomnav(set_daynav(page, nav)), encoding="utf-8")
 
     # The latest page: previous day is the newest older entry, no next day.
     older = next((x for x in days if x["date"] < d.isoformat()), None)
     nav = daynav(older["page"] if older else None, None,
                  datetime.date.fromisoformat(older["date"]) if older else None, None,
                  "games/catalog.html")
-    LATEST.write_text(set_daynav(latest_page, nav), encoding="utf-8")
+    LATEST.write_text(set_bottomnav(set_daynav(latest_page, nav)), encoding="utf-8")
 
     CATALOG_JSON.write_text(json.dumps({"days": days}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     style = re.search(r"<style>(.*?)</style>", LATEST.read_text(encoding="utf-8"), re.S).group(1)
-    CATALOG_HTML.write_text(catalog_page(style, days, datetime.date.fromisoformat(days[0]["date"])), encoding="utf-8")
+    style = BOTTOMNAV_CSS_RE.sub("", style)
+    CATALOG_HTML.write_text(set_bottomnav(catalog_page(style, days, datetime.date.fromisoformat(days[0]["date"]))), encoding="utf-8")
 
     n_mech = len({m.lower() for x in days for g in x["games"] for m in g["mechanics"]})
     print(f"{d.isoformat()}: {len(games)} games archived; catalog has {len(days)} days, {n_mech} mechanics")

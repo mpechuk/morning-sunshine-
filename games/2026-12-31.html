@@ -82,6 +82,12 @@ nav.daynav a:hover{color:var(--red)}
 nav.daynav span.off{color:var(--muted);border-bottom:2px solid transparent}
 nav.daynav .cat{margin-left:auto}
 /* /daynav */
+/* bottomnav */
+.bottomnav{margin-top:48px;border-top:2px solid var(--rule)}
+.bottomnav nav.sections{border-bottom:1px solid var(--hair,#ddd)}
+.bottomnav nav:last-child{border-bottom:none}
+.bottomnav + footer{margin-top:0}
+/* /bottomnav */
 </style>
 <!-- icon -->
 <link rel="icon" type="image/svg+xml" href="../icons/die.svg">
@@ -250,6 +256,17 @@ nav.daynav .cat{margin-left:auto}
 <div class="links"><a class="src" href="https://www.wgbh.org/news/local/2026-12-30/maine-residents-create-new-board-game-about-lobstering-in-penobscot-bay">GBH / Maine Public article</a> <a class="src" href="https://corkerthegame.com">Corker site</a></div>
 </article>
 </main>
+<!-- bottomnav -->
+<div class="bottomnav">
+  <nav class="sections" aria-label="Sections (bottom)">
+    <a href="../index.html">Good news</a>
+    <a href="../local.html">Henderson and Las Vegas</a>
+    <a href="../events.html">Things to do</a>
+    <a href="../boardgames.html">New board games</a>
+  </nav>
+  <nav class="daynav" aria-label="Board games by day (bottom)"><span class="off" aria-disabled="true">Previous day</span> <a href="2027-01-01.html" rel="next">Next day · Jan 1</a> <a class="cat" href="catalog.html">Catalog</a></nav>
+</div>
+<!-- /bottomnav -->
 <footer>Built from the publishers' pages, rulebooks where public, and news coverage. Rules that aren't public yet are marked as unknown rather than guessed. <a href="../">Back to The Morning Sunshine</a></footer>
 </div>
 </body>

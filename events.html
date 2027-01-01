@@ -56,6 +56,12 @@ nav.sections a:hover{color:var(--red)}
 
 nav.sections a[aria-current="page"]{color:var(--red);border-bottom-color:var(--ink)}
 body.section-page .section-head{margin-top:28px}
+/* bottomnav */
+.bottomnav{margin-top:48px;border-top:2px solid var(--rule)}
+.bottomnav nav.sections{border-bottom:1px solid var(--hair,#ddd)}
+.bottomnav nav:last-child{border-bottom:none}
+.bottomnav + footer{margin-top:0}
+/* /bottomnav */
 </style>
 <!-- icon -->
 <link rel="icon" type="image/svg+xml" href="icons/calendar.svg">
@@ -164,6 +170,16 @@ body.section-page .section-head{margin-top:28px}
 </section>
 </main>
 
+<!-- bottomnav -->
+<div class="bottomnav">
+  <nav class="sections" aria-label="Sections (bottom)">
+    <a href="index.html">Good news</a>
+    <a href="local.html">Henderson and Las Vegas</a>
+    <a href="events.html" aria-current="page">Things to do</a>
+    <a href="boardgames.html">New board games</a>
+  </nav>
+</div>
+<!-- /bottomnav -->
 <footer>Ten stories picked each morning, plus local news for Henderson and Las Vegas, with links to the original reporting.</footer>
 </div>
 </body>
