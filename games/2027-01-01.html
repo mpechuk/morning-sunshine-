@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="The Morning Sunshine: new board games for Friday, January 1, 2027, with an in-depth look at how each one plays and what is new.">
+<title>New board games · The Morning Sunshine · Friday, January 1, 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#ffffff;--ink:#111111;--muted:#5a5a5a;--rule:#111111;--hair:#dddddd;--block:#f1f1f1;--red:#e30613}
+@media (prefers-color-scheme: dark){:root{--bg:#111111;--ink:#f2f2f2;--muted:#a8a8a8;--rule:#f2f2f2;--hair:#2c2c2c;--block:#1c1c1c}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 64px}
+a{color:var(--ink)}
+.back{display:inline-block;font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px;margin-bottom:18px}
+.back:hover{color:var(--red)}
+header{border-top:10px solid var(--rule);padding-top:18px;margin-bottom:28px}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--rule);padding-bottom:14px}
+.brand{font-size:clamp(22px,4vw,30px);font-weight:900;letter-spacing:-0.03em;line-height:1;text-decoration:none}
+.brand span{color:var(--red)}
+.date{font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.08em}
+h1{font-size:clamp(40px,9vw,88px);font-weight:900;letter-spacing:-0.035em;line-height:.9;margin:22px 0 0}
+h1 span{color:var(--red)}
+.opener{font-size:clamp(18px,2.6vw,22px);font-weight:500;margin:16px 0 0;max-width:40em}
+.note{font-size:13px;color:var(--muted);margin:8px 0 0}
+nav ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:0 24px;border-top:2px solid var(--rule)}
+nav li a{display:flex;gap:10px;align-items:center;min-height:46px;text-decoration:none;border-bottom:1px solid var(--hair)}
+nav li a:hover b{color:var(--red)}
+nav .n{font-weight:900;color:var(--red);font-size:14px}
+.tag{display:inline-block;background:var(--red);color:#fff;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;padding:3px 7px;vertical-align:middle}
+.tag.alt{background:transparent;color:var(--muted);border:1px solid var(--hair)}
+article.game{margin-top:64px;border-top:10px solid var(--rule);padding-top:14px}
+.ghead{display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.ghead .num{font-size:clamp(44px,8vw,72px);font-weight:900;line-height:.8;letter-spacing:-0.05em;color:var(--red)}
+h2{font-size:clamp(28px,5vw,44px);font-weight:900;letter-spacing:-0.03em;line-height:1;margin:0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.gallery{margin:20px 0 0}
+.gallery .lead{max-width:860px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:12px;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.strip figure{flex:0 0 min(260px,70vw);scroll-snap-align:start}
+.strip .ph{border-bottom-width:4px}
+.mech{margin:16px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.mech-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+ul.mechanics{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px}
+ul.mechanics li{margin:0;border:1px solid var(--hair);padding:3px 9px;font-size:13px;font-weight:700}
+figure{margin:0}
+.ph{aspect-ratio:16/10;background:var(--block);position:relative;overflow:hidden;border-bottom:8px solid var(--red)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+figcaption a{color:var(--muted)}
+.facts{margin:20px 0 0;padding:14px 16px;background:var(--block);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr));gap:8px 18px;font-size:15px}
+.facts span{display:block;color:var(--muted);font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.1em}
+.lede{font-size:clamp(18px,2.4vw,21px);font-weight:500;margin:18px 0 0;max-width:40em}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 36px;margin-top:6px}
+@media(max-width:760px){.cols{grid-template-columns:1fr}}
+h3{font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin:24px 0 6px}
+h3.new::after{content:" ★"}
+p{margin:6px 0}
+ul,ol{padding-left:20px;margin:6px 0}
+li{margin:3px 0}
+.links{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 18px}
+a.src{font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px}
+a.src:hover{color:var(--red)}
+footer{margin-top:64px;border-top:2px solid var(--rule);padding-top:12px;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+nav.sections{display:flex;flex-wrap:wrap;gap:8px 22px;padding:12px 0;border-bottom:2px solid var(--rule)}
+nav.sections a{font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--red);padding:4px 0 1px}
+nav.sections a:hover{color:var(--red)}
+nav.sections a[aria-current="page"]{color:var(--red);border-bottom-color:var(--ink)}
+header{line-height:1.5}
+.masthead h1{margin:0}
+h1.page-title{font-size:clamp(28px,5vw,44px);letter-spacing:-0.03em;line-height:1;margin:28px 0 0}
+/* daynav */
+nav.daynav{display:flex;flex-wrap:wrap;gap:8px 22px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:13px}
+nav.daynav a,nav.daynav span{font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:2px 0 1px}
+nav.daynav a{color:var(--ink);border-bottom:2px solid var(--red)}
+nav.daynav a:hover{color:var(--red)}
+nav.daynav span.off{color:var(--muted);border-bottom:2px solid transparent}
+nav.daynav .cat{margin-left:auto}
+/* /daynav */
+</style>
+<!-- icon -->
+<link rel="icon" type="image/svg+xml" href="../icons/die.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="../icons/die-180.png">
+<link rel="manifest" href="../icons/die.webmanifest">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<!-- /icon -->
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="masthead">
+    <h1>The Morning Sunshine<span>.</span></h1>
+    <div class="date">Friday, January 1, 2027</div>
+  </div>
+  <nav class="sections" aria-label="Sections">
+    <a href="../index.html">Good news</a>
+    <a href="../local.html">Henderson and Las Vegas</a>
+    <a href="../events.html">Things to do</a>
+    <a href="../boardgames.html">New board games</a>
+  </nav>
+  <!-- daynav -->
+  <nav class="daynav" aria-label="Board games by day"><a href="2026-12-31.html" rel="prev">Previous day · Dec 31</a> <span class="off" aria-disabled="true">Next day</span> <a class="cat" href="catalog.html">Catalog</a></nav>
+<!-- /daynav -->
+  <h1 class="page-title">New board games<span>.</span></h1>
+  <p class="opener">Mordred is today&#x27;s most novel game: on its shared time dial, the player who leaves a sector last sets off that sector&#x27;s event, so falling behind also means choosing when wars break out.</p>
+  <p class="note">Six games, most novel first. It&#x27;s a quiet holiday week, so this edition looks back over the last 7 days. Each section links to its original pages. Photos belong to the publishers and outlets that published them; swipe each row for more.</p>
+</header>
+<nav aria-label="Games in this edition"><ol><li><a href="#mordred"><span class="n">01</span><b>Mordred</b><span class="tag">New</span></a></li><li><a href="#greenwood"><span class="n">02</span><b>Greenwood</b><span class="tag alt">Twist</span></a></li><li><a href="#warriors-of-god"><span class="n">03</span><b>Warriors of God: Men of Iron Volume VIII</b><span class="tag alt">Twist</span></a></li><li><a href="#fadenfroh"><span class="n">04</span><b>Fadenfroh</b></a></li><li><a href="#caesar-rome-vs-rome"><span class="n">05</span><b>Caesar: Rome vs. Rome</b></a></li><li><a href="#power-rangers-impossible-odds"><span class="n">06</span><b>Power Rangers: Impossible Odds</b></a></li></ol></nav>
+<main>
+<article class="game" id="mordred" data-name="Mordred" data-date="2027-01-01">
+<div class="ghead"><span class="num">01</span><h2 class="game-name">Mordred</h2> <span class="tag">New</span></div>
+<div class="gallery"><div class="lead"><figure><div class="ph"><img src="https://www.cmon.com/wp-content/uploads/2025/01/Packshot_890x600.png" alt="Mordred box and components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.cmon.com/products/mordred/">CMON</a></figcaption></figure></div><div class="strip" aria-label="More photos"><figure><div class="ph"><img src="https://www.cmon.com/wp-content/uploads/2025/01/Components1_890x300-1.png" alt="Mordred miniatures and components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.cmon.com/products/mordred/">CMON</a></figcaption></figure><figure><div class="ph"><img src="https://www.cmon.com/wp-content/uploads/2025/01/Components2_890x300-1.png" alt="More Mordred components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.cmon.com/products/mordred/">CMON</a></figcaption></figure><figure><div class="ph"><img src="https://www.cmon.com/wp-content/uploads/2025/01/Components3_890x300.png" alt="Mordred cards and tokens" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.cmon.com/products/mordred/">CMON</a></figcaption></figure><figure><div class="ph"><img src="https://icv2.com/images/article_thumbs/650x650_84e8c21a50c6a01b2f2c5851d2ffc8f602675cba02b33717a98b371f.jpg" alt="Mordred product image" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/64179/mordred-is-coming-retail">CMON, via ICv2</a></figcaption></figure></div></div>
+<div class="facts"><div><span>Publisher</span>CMON</div><div><span>Designers</span>Alexio Schneeberger and Andrea Chiarvesio; art by Adrian Smith</div><div><span>Type</span>Asymmetric area control with miniatures</div><div><span>Players</span>2 to 4 (5 with Old Enemies)</div><div><span>Time and age</span>About 90 min, 14+</div><div><span>Status</span>Retail release Jan 22, $119.99; Old Enemies expansion $64.99</div></div>
+<div class="mech"><span class="mech-label">Mechanics</span><ul class="mechanics" data-label="Mechanics"><li>Area Majority / Influence</li><li>Variable Player Powers</li><li>Time Track</li><li>Action Selection</li><li>Events</li><li>Card Play Conflict Resolution</li></ul></div>
+<p class="lede">King Arthur is gone and Mordred&#x27;s magic has fused Britain with the fae realm. Four asymmetric factions fight for territory and for the favour of Mordred, Morgana and Merlin. CMON announced on Dec 29 that it is coming to shops.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>The active player is always the one whose Time tracker is furthest behind on the Chaos Dial.</li><li>Take exactly one action: March (move groups, 1 time per group, up to 6), Muster (move your Chief free, then add units there for 1 time each) or Magic (cast as many spells as you have Mystics in play, paying their total cost).</li><li>Place an Action disc on that action's slot. Each disc already there adds +1 to the cost, so repeating an action gets dearer until you take your discs back.</li><li>Advance your Time tracker by the cost. If you are the last tracker to leave a sector, that sector's event fires: Monsters, Leader (leaders move and drop favour), Fate cards or War.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Chaos Dial:</b> a shared circular time track that sets both turn order and game length. The game ends once every tracker has crossed the Chaos Line twice.</li><li><b>Events fired by the last one out:</b> a sector's event triggers only when the final tracker leaves it, except War, which also fires when anyone passes through.</li><li><b>Cauldron of Knowledge:</b> before the midpoint, each Fate event plays one card now and stores one face down. At Chaos Breakout the stored cards all resolve in order.</li><li><b>Chaos Breakout:</b> at the midpoint the Lost Lands open with random tiles, leaders move and new favour appears on the borders.</li><li><b>War:</b> each side plays one hidden Combat card per unit in the fight; attack above defence removes the difference. Majority in a territory then takes its favour tokens.</li><li><b>Scoring:</b> most favour wins, with leader bonuses in the advanced game.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Time is both your budget and your turn order. A cheap action lets you act again sooner, but it also drags you toward whichever event you would rather avoid, and being last out of a sector means you pull its trigger. The escalating disc cost pushes you to vary actions, and the Cauldron lets early Fate cards pile up into one big swing at the midpoint, so the map can change sharply halfway through.</p>
+<h3>Interaction</h3><p>Direct. Players fight over territories in War events, and the timing of who triggers War or Leader events is itself a weapon.</p>
+<h3 class="new">What's new</h3><p>Time tracks that pick the next player are familiar from Tokaido, Patchwork and Thebes. The fresh part here is that the board&#x27;s events are fired by the player who leaves a sector last, so trailing on the dial, which normally only means you go next, also hands you control of when monsters move and wars break out. Storing half the early event cards for a mass release at the midpoint is another unusual pacing device.</p>
+<h3>Design takeaways</h3><ul><li>Tie events to movement along a time track, so timing an action is also choosing which event you set off.</li><li>A rising cost for repeating the same action is a cheap way to push variety without banning repeats.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://icv2.com/articles/news/view/64179/mordred-is-coming-retail">ICv2: Mordred is coming to retail</a> <a class="src" href="https://www.cmon.com/products/mordred/">CMON product page</a> <a class="src" href="https://cmon.com/wp-content/uploads/2024/10/MOR001_Rulebook.pdf">Rulebook PDF</a></div>
+</article>
+<article class="game" id="greenwood" data-name="Greenwood" data-date="2027-01-01">
+<div class="ghead"><span class="num">02</span><h2 class="game-name">Greenwood</h2> <span class="tag alt">Twist</span></div>
+<div class="gallery"><div class="lead"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Greenwood-Main-Display.jpg" alt="Greenwood box and game in play" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://bleedingcool.com/games/becomes-the-primal-spirits-to-save-the-land-of-greenwood/">Feuerland Spiele, via Bleeding Cool</a></figcaption></figure></div><div class="strip" aria-label="More photos"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Greenwood-Image-1.jpg" alt="Greenwood components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://bleedingcool.com/games/becomes-the-primal-spirits-to-save-the-land-of-greenwood/">Feuerland Spiele, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Greenwood-Image-2.jpg" alt="Greenwood cards and board" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://bleedingcool.com/games/becomes-the-primal-spirits-to-save-the-land-of-greenwood/">Feuerland Spiele, via Bleeding Cool</a></figcaption></figure><figure><div class="ph"><img src="https://www.wargamer.com/wp-content/sites/wargamer/2026/10/greenwood-first-impressions-board.jpg" alt="The Greenwood forest board" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.wargamer.com/greenwood/first-impressions">Wargamer first impressions</a></figcaption></figure><figure><div class="ph"><img src="https://www.wargamer.com/wp-content/sites/wargamer/2026/10/greenwood-first-impressions-hand.jpg" alt="A hand of Greenwood companion cards" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.wargamer.com/greenwood/first-impressions">Wargamer first impressions</a></figcaption></figure></div></div>
+<div class="facts"><div><span>Publisher</span>Feuerland Spiele; Capstone Games in North America</div><div><span>Designer</span>Not named in the sources I read</div><div><span>Type</span>Engine-building euro with a rescue map</div><div><span>Players</span>1 to 4</div><div><span>Time</span>About 40 to 160 min</div><div><span>Status</span>Out now, about $100</div></div>
+<div class="mech"><span class="mech-label">Mechanics</span><ul class="mechanics" data-label="Mechanics"><li>Engine Building</li><li>Hand Management</li><li>Point to Point Movement</li><li>Tile Placement</li><li>Variable Player Powers</li><li>Solo / Solitaire Game</li></ul></div>
+<p class="lede">You are a Primal Spirit leading forest companions to free captive creatures from the High Circle. Bleeding Cool covered its North American arrival on Dec 31.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Dusk: choose three of four perks: play a Companion card, gain Aurora by discarding a card, protect yourself from a Threat, or add Strength.</li><li>Departure: spend Aurora to clear Hiking tokens or cast spells.</li><li>Night: in turn order, take one action or pass. Put Energy on your own Companion to use it, a Spy on a rival's already-activated Companion to copy it, or a Hiking token on a Companion to move on the forest map instead.</li><li>Dawn: each unused Energy token and Spy scores a point. Three rounds in all.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Spies:</b> copy a Companion that another player has just activated, as long as no Spy is on it yet. Threat cards can punish spying unless you protected yourself at Dusk.</li><li><b>Forest map:</b> your Wayfinding level sets how far you move (2 to 4). Spaces let you Study for Knowledge, Rescue a creature, take a Lumen Sprite or climb a Tower.</li><li><b>Submarine:</b> rescued creatures are polyomino tiles packed into your personal grid; columns, diagonals and marked areas pay bonuses.</li><li><b>Two tracks:</b> Wayfinding and Strength grow your engine as the game goes on.</li><li><b>Clans (advanced):</b> each clan adds an ability, and any player can use any clan's ability in play.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Every Companion you activate becomes a menu for your rivals, so the order of Night actions matters: use a strong card late and fewer Spies can follow it, use it early and you may feed the table. Unused Energy and Spies score at Dawn, so passing early is a real option. The map and the submarine pull on the same Hiking tokens as your Companions, so every movement costs you an ability.</p>
+<h3>Interaction</h3><p>Indirect but pointed: spying on what others just activated, racing for creatures on the map, and Threats that tax spying.</p>
+<h3>What's new</h3><p>Using other players&#x27; engine pieces is known from Keyflower and Lords of Waterdeep-style shared buildings, and tile packing from A Feast for Odin and Patchwork. Here you may only copy a card that its owner has just used that round, which turns your own activations into a signal and a gift. It&#x27;s a fresh twist rather than a new mechanic.</p>
+<h3>Design takeaways</h3><ul><li>Let rivals copy only what you just used, and every activation becomes a timing decision.</li><li>Paying points for unused actions makes passing a choice, not a loss.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://bleedingcool.com/games/becomes-the-primal-spirits-to-save-the-land-of-greenwood/">Bleeding Cool</a> <a class="src" href="https://www.wargamer.com/greenwood/first-impressions">Wargamer first impressions</a> <a class="src" href="https://rulespal.com/greenwood/rulebook">Rules summary (RulesPal)</a> <a class="src" href="https://capstone-games.com/products/greenwood">Capstone Games page</a></div>
+</article>
+<article class="game" id="warriors-of-god" data-name="Warriors of God: Men of Iron Volume VIII" data-date="2027-01-01">
+<div class="ghead"><span class="num">03</span><h2 class="game-name">Warriors of God: Men of Iron Volume VIII</h2> <span class="tag alt">Twist</span></div>
+<div class="gallery"><div class="lead"><figure><div class="ph"><img src="https://theplayersaid.com/wp-content/uploads/2026/12/warriors-of-god-moi-viii-p500-cover.jpg?w=616" alt="Warriors of God box cover" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">GMT Games, via The Players&#x27; Aid</a></figcaption></figure></div><div class="strip" aria-label="More photos"><figure><div class="ph"><img src="https://theplayersaid.com/wp-content/uploads/2026/12/warriorsofgod_banner1-1.jpg?w=616" alt="Warriors of God banner art" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">GMT Games, via The Players&#x27; Aid</a></figcaption></figure></div></div>
+<div class="facts"><div><span>Publisher</span>GMT Games</div><div><span>Designer</span>Petr Mojžíš</div><div><span>Type</span>Medieval tactical wargame</div><div><span>Players</span>2</div><div><span>Battles</span>Nine, from Sudoměř to Lipany (1420 to 1434)</div><div><span>Status</span>On GMT&#x27;s P500 pre-order list, $47</div></div>
+<div class="mech"><span class="mech-label">Mechanics</span><ul class="mechanics" data-label="Mechanics"><li>Hexagon Grid</li><li>Dice Rolling</li><li>Simulation</li><li>Scenario / Mission / Campaign Game</li></ul></div>
+<p class="lede">The eighth Men of Iron volume covers the Hussite Wars, where peasant armies behind chained wagon forts beat crusader knights. The Players&#x27; Aid listed it among new pre-orders on Jan 1.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Full rules aren't public yet; it uses the Men of Iron series system.</li><li>What is known: each battle has its own special rules, and war wagons switch between a chained, fortress-like state and a vulnerable moving state.</li></ol>
+<h3>Mechanics</h3><ul><li><b>War wagons as units and terrain:</b> a wagon is a unit you move, and when chained it becomes a fortification that protects the troops around it.</li><li><b>Single-counter crews:</b> a wagon's crew fights from the same counter as the wagon.</li><li><b>Leaders:</b> Žižka, Prokop the Great and Sigismund of Luxembourg appear.</li><li><b>Unknown yet:</b> exact activation and combat changes from earlier volumes.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>The two wagon states set up the key choice: stay chained and be hard to crack but static, or unchain to move and become a target. That mirrors the real Hussite tactic of baiting attacks against a wagon fort before a counter-charge.</p>
+<h3>Interaction</h3><p>Direct head-to-head combat.</p>
+<h3>What's new</h3><p>A piece that is a unit in one state and terrain in another is uncommon; most wargames treat fortifications as markers or map features. It&#x27;s a neat way to model wagon forts without extra rules for building them.</p>
+<h3>Design takeaways</h3><ul><li>Let one component switch roles, unit or terrain, and the switch itself becomes the decision.</li><li>Model a historical tactic as a state change instead of a special rule.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">The Players&#x27; Aid: Wargame Watch, January 2027</a> <a class="src" href="https://www.gmtgames.com/p-1276-warriors-of-god-men-of-iron-volume-viii.aspx">GMT Games page (wouldn&#x27;t load for me)</a></div>
+</article>
+<article class="game" id="fadenfroh" data-name="Fadenfroh" data-date="2027-01-01">
+<div class="ghead"><span class="num">04</span><h2 class="game-name">Fadenfroh</h2> </div>
+<div class="gallery"><div class="lead"><figure><div class="ph"><img src="https://icv2.com/images/uploads/0fd39e34d1d1f91fa67d5ca0a34473ea427e31a6a954828f83e9a790.jpg" alt="Fadenfroh box" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh">Pandasaurus Games, via ICv2</a></figcaption></figure></div><div class="strip" aria-label="More photos"><figure><div class="ph"><img src="https://icv2.com/images/article_thumbs/650x650_fcd8c7d8da1e042936b3723ee83ab34863394306af32aeb8f18cd690.jpg" alt="Fadenfroh cards and components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh">Pandasaurus Games, via ICv2</a></figcaption></figure><figure><div class="ph"><img src="https://icv2.com/images/article_thumbs/650x650_9bc4becebe20a5cc302b31667263a12b2c4247168265efdeaa37fd70.jpg" alt="Fadenfroh layered card rows" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh">Pandasaurus Games, via ICv2</a></figcaption></figure><figure><div class="ph"><img src="https://images-toolbox.webediagaming.de/wp-content/uploads/2026/12/Fadenfroh-Widget.jpg" alt="Fadenfroh German edition" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://www.gamepro.de/artikel/tobis-brettspieltipps-2026,3464278,seite6.html">1 More Time Games, via GamePro</a></figcaption></figure></div></div>
+<div class="facts"><div><span>Publisher</span>1 More Time Games; Pandasaurus Games in North America</div><div><span>Designers</span>Alexander Pfister and Jordy Adan</div><div><span>Type</span>Cozy card-layering game</div><div><span>Players</span>1 to 4, with solo mode</div><div><span>Time and age</span>About 30 min, 8+</div><div><span>Status</span>Out Jan 22 in North America, $29.95</div></div>
+<div class="mech"><span class="mech-label">Mechanics</span><ul class="mechanics" data-label="Mechanics"><li>Open Drafting</li><li>Pattern Building</li><li>Set Collection</li><li>Solo / Solitaire Game</li></ul></div>
+<p class="lede">An embroidery game: you stitch summer-garden memories by layering cloth cards so the right berries, critters and flowers show through. Pandasaurus announced its North American edition on Dec 30.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Each round, draft cards from the middle of the table.</li><li>Layer them into your three rows so that the symbols you want stay visible.</li><li>Draft thread tokens (extra cards) and needle tokens (extra placements) when they help.</li><li>Score the round against that round's goals. Five rounds in all.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Layering:</b> cards overlap, so each new card covers part of what is already there.</li><li><b>Changing goals:</b> scoring cards set before the game decide what counts in each round.</li><li><b>Thread and needle tokens:</b> extra cards and extra placements, contested in the draft.</li><li><b>Unknown yet:</b> exact scoring values and how ties in the draft are handled.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>Because goals change each round, a symbol you cover now may be the one you need later, so every placement trades today&#x27;s points against tomorrow&#x27;s. The tokens are the flex: grab a needle and you can fix a row, but that leaves a card or a token for someone else.</p>
+<h3>Interaction</h3><p>Indirect, through the shared draft and the fight over thread and needle tokens.</p>
+<h3>What's new</h3><p>Overlapping cards to reveal symbols is known from Sprawlopolis, and round-by-round goals are common. The stitching theme is the fresh part, and it fits the layering well.</p>
+<h3>Design takeaways</h3><ul><li>Covering is a natural way to make a spatial choice hurt: whatever you gain hides something.</li><li>Per-round goals set at the start let players plan ahead while still changing what matters.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://icv2.com/articles/news/view/64186/pandasaurus-stitches-up-fadenfroh">ICv2: Pandasaurus stitches up Fadenfroh</a> <a class="src" href="https://www.gamepro.de/artikel/tobis-brettspieltipps-2026,3464278,seite6.html">GamePro review (German)</a></div>
+</article>
+<article class="game" id="caesar-rome-vs-rome" data-name="Caesar: Rome vs. Rome" data-date="2027-01-01">
+<div class="ghead"><span class="num">05</span><h2 class="game-name">Caesar: Rome vs. Rome</h2> </div>
+<div class="gallery"><div class="lead"><figure><div class="ph"><img src="https://theplayersaid.com/wp-content/uploads/2026/12/caesar-rome-vs-rome-p500-cover.jpg?w=616" alt="Caesar: Rome vs. Rome cover" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">GMT Games, via The Players&#x27; Aid</a></figcaption></figure></div><div class="strip" aria-label="More photos"><figure><div class="ph"><img src="https://theplayersaid.com/wp-content/uploads/2026/12/caesar_rvr_map_setup.jpg?w=616" alt="The map set up for play" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">GMT Games, via The Players&#x27; Aid</a></figcaption></figure><figure><div class="ph"><img src="https://theplayersaid.com/wp-content/uploads/2026/11/img_3982.jpg?w=616" alt="Prototype being played at SDHistCon" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">The Players&#x27; Aid</a></figcaption></figure></div></div>
+<div class="facts"><div><span>Publisher</span>GMT Games</div><div><span>Designers</span>Mark Herman and Mark Simonitch</div><div><span>Type</span>Card-driven wargame</div><div><span>Players</span>2</div><div><span>Scale</span>One turn per year, 49 to 45 BC</div><div><span>Status</span>On GMT&#x27;s P500 since December, $53</div></div>
+<div class="mech"><span class="mech-label">Mechanics</span><ul class="mechanics" data-label="Mechanics"><li>Card Driven</li><li>Dice Rolling</li><li>Point to Point Movement</li><li>Area Majority / Influence</li></ul></div>
+<p class="lede">Caesar against the Senate, first led by Pompey, in the Roman Civil War, using the system from Caesar: Rome vs. Gaul.</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>Players alternate playing strategy cards, each for its event or for action points.</li><li>Action points move armies, recruit and fight.</li><li>Battles use dice, a battle table, and leaders and elite units for rerolls.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Card-driven:</b> the event-or-points choice on every card, as in Rome vs. Gaul.</li><li><b>Recruitment provinces:</b> controlling them is central to keeping armies in the field.</li><li><b>Rerolls from quality:</b> leaders and elite units let you reroll battle dice.</li><li><b>Unknown yet:</b> victory conditions and card count.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>With one turn a year and a hand of cards, the tension is between spending a card on a powerful event or on the action points to hold recruitment provinces. Rerolls make leaders worth protecting.</p>
+<h3>Interaction</h3><p>Direct two-player conflict.</p>
+<h3>What's new</h3><p>No new mechanic. It carries a proven card-driven system into a civil war, where both sides draw on the same Roman resources. The Players&#x27; Aid, who played a prototype, found it familiar but fresher than Rome vs. Gaul.</p>
+<h3>Design takeaways</h3><ul><li>A good system can move to a new conflict when the geography of recruiting changes who controls what.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://theplayersaid.com/2027/01/01/wargame-watch-whats-new-upcoming-january-2027/">The Players&#x27; Aid: Wargame Watch, January 2027</a> <a class="src" href="https://www.gmtgames.com/p-1277-caesar-rome-vs-rome.aspx">GMT Games page (wouldn&#x27;t load for me)</a></div>
+</article>
+<article class="game" id="power-rangers-impossible-odds" data-name="Power Rangers: Impossible Odds" data-date="2027-01-01">
+<div class="ghead"><span class="num">06</span><h2 class="game-name">Power Rangers: Impossible Odds</h2> </div>
+<div class="gallery"><div class="lead"><figure><div class="ph"><img src="https://bleedingcool.com/wp-content/uploads/2026/12/Power-Rangers-Impossible-Odds-Box-Art-2000x1125.jpg" alt="Power Rangers: Impossible Odds box art" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://bleedingcool.com/games/roll-the-dice-against-rita-in-power-rangers-impossible-odds/">Renegade Game Studios, via Bleeding Cool</a></figcaption></figure></div><div class="strip" aria-label="More photos"><figure><div class="ph"><img src="https://icv2.com/images/article_thumbs/650x650_a2a1116c3467e45fd290272bfa5de856c161d720eb2f03f045db2c86.jpg" alt="Power Rangers: Impossible Odds components" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/63577/power-rangers-face-impossible-odds">Renegade Game Studios, via ICv2</a></figcaption></figure><figure><div class="ph"><img src="https://icv2.com/images/article_thumbs/650x650_dad208256f7ae5a16a7d8c51774aeade3a69d7ea0469a14b8434b3e3.jpg" alt="Power Rangers: Impossible Odds dice and standees" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/63577/power-rangers-face-impossible-odds">Renegade Game Studios, via ICv2</a></figcaption></figure><figure><div class="ph"><img src="https://icv2.com/images/uploads/881504e6536de2c041599e806c1e2bb5ae69ba4d62ff298f32899158.jpg" alt="Power Rangers: Impossible Odds promotional image" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest('figure').style.display='none'"></div><figcaption>Image: <a href="https://icv2.com/articles/news/view/63577/power-rangers-face-impossible-odds">Renegade Game Studios, via ICv2</a></figcaption></figure></div></div>
+<div class="facts"><div><span>Publisher</span>Renegade Game Studios</div><div><span>Designers</span>Myles Wallace and Alex Blakeney</div><div><span>Type</span>Cooperative dice game</div><div><span>Players</span>2 to 5</div><div><span>Time and age</span>45 to 60 min, 14+</div><div><span>Status</span>Pre-order now, out April 2027, $40</div></div>
+<div class="mech"><span class="mech-label">Mechanics</span><ul class="mechanics" data-label="Mechanics"><li>Cooperative Game</li><li>Dice Rolling</li><li>Variable Player Powers</li></ul></div>
+<p class="lede">The original five Rangers roll and combine dice to hold back Putties and bring down one of four bosses. Pre-orders opened this week (Bleeding Cool, Dec 31).</p>
+<div class="cols"><div>
+<h3>How a turn works</h3><ol class="steps"><li>The full rules aren't public.</li><li>What is known: roll your dice, use Power Up tokens to change results, clear Putties from the city's locations and damage the boss.</li><li>Crises break out and have to be dealt with along the way.</li></ol>
+<h3>Mechanics</h3><ul><li><b>Shared boss health:</b> bring it to zero to win, which also stops the Putty invasion.</li><li><b>Power Ups:</b> 30 tokens for manipulating dice.</li><li><b>Pressure:</b> Putty pawns spread across seven locations, and Crisis tokens add problems.</li><li><b>Four bosses:</b> Goldar, Terror Toad, Chunky Chicken and Knasty Knight.</li></ul>
+</div><div>
+<h3>How they fit together</h3><p>A classic co-op tension between offence and clean-up: every die spent on the boss is one not spent on Putties. Power Ups are the currency that lets a team line up a big combined hit.</p>
+<h3>Interaction</h3><p>Fully cooperative.</p>
+<h3>What's new</h3><p>No new mechanic. It&#x27;s a licensed co-op dice game in the Pandemic-style pressure mould.</p>
+<h3>Design takeaways</h3><ul><li>Giving the team a shared die-fixing resource encourages them to plan one big combined turn.</li></ul>
+</div></div>
+<div class="links"><a class="src" href="https://bleedingcool.com/games/roll-the-dice-against-rita-in-power-rangers-impossible-odds/">Bleeding Cool</a> <a class="src" href="https://icv2.com/articles/news/view/63577/power-rangers-face-impossible-odds">ICv2 announcement</a></div>
+</article>
+</main>
+<footer>Built from the publishers' pages, rulebooks where public, and news coverage. Rules that aren't public yet are marked as unknown rather than guessed. <a href="../">Back to The Morning Sunshine</a></footer>
+</div>
+</body>
+</html>

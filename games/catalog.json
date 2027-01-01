@@ -1,6 +1,87 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "page": "games/2027-01-01.html",
+      "games": [
+        {
+          "name": "Mordred",
+          "anchor": "mordred",
+          "label": "New",
+          "type": "Asymmetric area control with miniatures",
+          "mechanics": [
+            "Area Majority / Influence",
+            "Variable Player Powers",
+            "Time Track",
+            "Action Selection",
+            "Events",
+            "Card Play Conflict Resolution"
+          ]
+        },
+        {
+          "name": "Greenwood",
+          "anchor": "greenwood",
+          "label": "Twist",
+          "type": "Engine-building euro with a rescue map",
+          "mechanics": [
+            "Engine Building",
+            "Hand Management",
+            "Point to Point Movement",
+            "Tile Placement",
+            "Variable Player Powers",
+            "Solo / Solitaire Game"
+          ]
+        },
+        {
+          "name": "Warriors of God: Men of Iron Volume VIII",
+          "anchor": "warriors-of-god",
+          "label": "Twist",
+          "type": "Medieval tactical wargame",
+          "mechanics": [
+            "Hexagon Grid",
+            "Dice Rolling",
+            "Simulation",
+            "Scenario / Mission / Campaign Game"
+          ]
+        },
+        {
+          "name": "Fadenfroh",
+          "anchor": "fadenfroh",
+          "label": "",
+          "type": "Cozy card-layering game",
+          "mechanics": [
+            "Open Drafting",
+            "Pattern Building",
+            "Set Collection",
+            "Solo / Solitaire Game"
+          ]
+        },
+        {
+          "name": "Caesar: Rome vs. Rome",
+          "anchor": "caesar-rome-vs-rome",
+          "label": "",
+          "type": "Card-driven wargame",
+          "mechanics": [
+            "Card Driven",
+            "Dice Rolling",
+            "Point to Point Movement",
+            "Area Majority / Influence"
+          ]
+        },
+        {
+          "name": "Power Rangers: Impossible Odds",
+          "anchor": "power-rangers-impossible-odds",
+          "label": "",
+          "type": "Cooperative dice game",
+          "mechanics": [
+            "Cooperative Game",
+            "Dice Rolling",
+            "Variable Player Powers"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "page": "games/2026-12-31.html",
       "games": [
